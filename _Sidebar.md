@@ -1,7 +1,7 @@
 #[[SFCTA Warehouse|home]]
 
 ### Task 1
-- [Meeting Notes]
+- [[Meeting Notes]]
 
 ### Task 2
 - TBA
