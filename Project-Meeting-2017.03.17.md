@@ -6,13 +6,14 @@ Links to (likely) software packages are up at https://github.com/sfcta/warehouse
 
 ### Use case review questions / issues
 - Joe prioritized the use cases for us (@billyc -- to add here)
-- Need to discuss subtasks written up here: [[Task 1: Review Data]]
+- Need to discuss subtasks written up on wiki: [[task 1 | Task 1: Review Data]] [[task 2 | Task 2: Design Warehouse]]
 
 ### Data review questions / issues
-- Billy started a best-practices document here -- lots more to come though. 
+- Billy started a [best-practices document](https://docs.google.com/a/okbecause.com/document/d/1QceAjO5b3RvOdJ_fPY8ggZLuMmByEgLxTIMN-3413ss/edit?usp=sharing) -- just a bare outline so far.
 - How do we learn about best practices for acquisition and maintenance?
 - Joe says managing CMP metrics have already been thought about at SFCTA. Who do I need to connect with?
-- Task 2 
+- Can I get the datasets so I can start exploring/playing with it?
 
 ### Hardware resources
-- After a couple tries, as of Thursday 3/16 we now have VPN access and two virtual servers set up at SFCTA
+- After a couple tries, as of Thursday 3/16 we now have VPN access and two virtual servers set up at SFCTA! Yay.
+
