@@ -13,6 +13,8 @@
 - How do we learn about best practices for acquisition and maintenance
 - Managing CMP metrics have already been thought about at SFCTA
 - Billy will create a collaborative document on best practices
+- Billy will develop a subtask list
 
 ### Hardware resources
 - Billy will send email to Joe with initial hw recommendations
+- SFCTA to setup VMs
