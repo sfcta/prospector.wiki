@@ -5,8 +5,8 @@ Links to (likely) software packages are up at https://github.com/sfcta/warehouse
 - Google Drive shared folder set up [here](https://drive.google.com/drive/folders/0B1vydk_MXcKFTVoxX09xbHcwYW8)
 
 ### Use case review questions / issues
-- Data Warehouse priorities document moved to GDrive 
 - Joe prioritized the use cases for us (@billyc -- to add here)
+- Need to discuss subtasks written up here: [[Task 1: Review Data]]
 
 ### Data review questions / issues
 - Billy started a best-practices document here -- lots more to come though. 
