@@ -3,6 +3,7 @@ Links to (likely) software packages are up at https://github.com/sfcta/warehouse
 ### Project management update (meetings, PM tools, communication)
 - Joe checked Github, and only 4 of 10 private repos are currently used. Plenty of space for us.
 - Google Drive shared folder set up [here](https://drive.google.com/drive/folders/0B1vydk_MXcKFTVoxX09xbHcwYW8)
+- Billy worked on the Project Wiki, added front page, task lists, etc
 
 ### Use case review questions / issues
 - Joe prioritized the use cases for us (@billyc -- to add here)
