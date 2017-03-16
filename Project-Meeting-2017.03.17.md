@@ -8,8 +8,8 @@ Project Status
 - Google Drive shared folder set up. 
 
 ### Use case review questions / issues
-- Data Warehouse priorities documents will be moved to GDrive
-- Joe prioritized the use cases for us:
+- Data Warehouse priorities document moved to GDrive [here](https://drive.google.com/drive/folders/0B1vydk_MXcKFTVoxX09xbHcwYW8)
+- Joe prioritized the use cases for us  
 
 ### Data review questions / issues
 - How do we learn about best practices for acquisition and maintenance
