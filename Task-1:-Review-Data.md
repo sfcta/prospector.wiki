@@ -2,9 +2,6 @@
 
 The main deliverable for Task 1 is a memo summarizing the target datasets, an approach to continuous longitudinal data updates, and eventual expansion of the data warehouse into additional datasets. With that in mind, the following subtasks emerge.
 
-
-⚪️to-do&nbsp; 🔷in-progress&nbsp; ✅complete
-
 | Status | Sub-task |
 | --- | --- |
 ✅ | Get list of datasets from SFCTA  
@@ -13,6 +10,8 @@ The main deliverable for Task 1 is a memo summarizing the target datasets, an ap
 ⚪️ | Learn about existing SFCTA data processes for target datasets: CMP and fast-trips
 ⚪️ | Devise proposed approach to expansion into eventual new datasets
 ⚪️ | Write up data management plan
+
+⚪️to-do&nbsp; 🔷in-progress&nbsp; ✅complete
 
 
 
