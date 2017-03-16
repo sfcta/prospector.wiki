@@ -1,6 +1,6 @@
 # [[SFCTA Warehouse|home]]
 
-* [[Home]|home]]
+* [[Home|home]]
 
 ### Admin
 - [GDrive Folder](https://drive.google.com/drive/folders/0B1vydk_MXcKFTVoxX09xbHcwYW8)
