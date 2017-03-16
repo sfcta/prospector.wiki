@@ -11,11 +11,8 @@
 - [[Software and Tools]]
 
 ### [[Task 3: Data Protocols & Procedures]]
-- TBA
 
 ### [[Task 4: Implement]]
-- TBA
 
 ### [[Task 5: Documentation]]
-- TBA
 
