@@ -8,8 +8,6 @@ Links to (likely) software packages are up at https://github.com/sfcta/warehouse
 - Data Warehouse priorities document moved to GDrive 
 - Joe prioritized the use cases for us (@billyc -- to add here)
 
-@billyc 
-
 ### Data review questions / issues
 - Billy started a best-practices document here -- lots more to come though. 
 - How do we learn about best practices for acquisition and maintenance?
