@@ -15,5 +15,9 @@ These tasks will be flexible, based on findings from Task 1, our continuing conv
 
 ⚪️to-do&nbsp; 🔹in-progress&nbsp; ✅complete
 
+---
+## Subtask Notes
+
+* [[Software and Tools]] describes some candidate software tools
 
 
