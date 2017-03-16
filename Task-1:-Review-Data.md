@@ -1,5 +1,3 @@
-# Review Data subtasks
-
 The main deliverable for Task 1 is a memo summarizing the target datasets, an approach to continuous longitudinal data updates, and eventual expansion of the data warehouse into additional datasets. With that in mind, the following subtasks emerge.
 
 | Status | Sub-task |
