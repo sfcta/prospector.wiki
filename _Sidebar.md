@@ -1,4 +1,4 @@
-#[[SFCTA Warehouse|home]]
+# [[SFCTA Warehouse|home]]
 
 ### Task 1: Review Data
 - [[Meeting Notes]]
