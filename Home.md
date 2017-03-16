@@ -2,7 +2,16 @@
 
 We're building a data warehouse for SFCTA! Project notes will go here.
 
-## Tasks
+## Task 1: Review Data
+
+## Task 1: Design Data Warehouse
+
+## Task 3: Develop Data Acquisition and Maintenance Protocols & Procedures
+
+## Task 4: Implement Warehouse
+
+## Task 5: Documentation
+
 
 ## Software, Documents, Links
 
