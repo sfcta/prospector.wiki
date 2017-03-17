@@ -15,9 +15,8 @@ Links to (likely) software packages are up at [[Software and Tools]]
 5. Countywide VMT estimates (Caltrans countywide counts)
 6. Count data (Count Dracula? PeMS, SFCTA, SFMTA)
 
-- Need to discuss subtasks written up on wiki: [[task 1 | Task 1: Review Data]] [[task 2 | Task 2: Design Warehouse]]
-
 ### Data review questions / issues
+- Need to discuss subtasks written up on wiki: [[task 1 | Task 1: Review Data]] [[task 2 | Task 2: Design Warehouse]]
 - Billy started a [best-practices document](https://docs.google.com/a/okbecause.com/document/d/1QceAjO5b3RvOdJ_fPY8ggZLuMmByEgLxTIMN-3413ss/edit?usp=sharing) -- just a bare outline so far.
 - How do we learn about best practices for acquisition and maintenance?
 - Joe says managing CMP metrics have already been thought about at SFCTA. Who do I need to connect with?
@@ -27,3 +26,7 @@ Links to (likely) software packages are up at [[Software and Tools]]
 ### Hardware resources
 - After a couple tries, as of Thursday 3/16 we now have VPN access and two virtual servers set up at SFCTA! Yay.
 
+
+### Other questions
+- Shall we add dates to tasks?
+- Who at SFCTA will help with these tasks, and how?
