@@ -14,6 +14,7 @@ Links to (likely) software packages are up at [[Software and Tools]]
 - How do we learn about best practices for acquisition and maintenance?
 - Joe says managing CMP metrics have already been thought about at SFCTA. Who do I need to connect with?
 - Can I get the datasets so I can start exploring/playing with it?
+- Tell me about Count Dracula -- I know CMP isn't traffic counts, but CDracula is Postgres with a front end...
 
 ### Hardware resources
 - After a couple tries, as of Thursday 3/16 we now have VPN access and two virtual servers set up at SFCTA! Yay.
