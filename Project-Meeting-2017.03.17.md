@@ -6,7 +6,15 @@ Links to (likely) software packages are up at [[Software and Tools]]
 - Billy worked on the Project Wiki, added front page, task lists, etc
 
 ### Use case review questions / issues
-- Joe prioritized the use cases for us (@billyc -- to add here)
+1. LOS monitoring data (CMP)
+2. Transit speed, speed reliability, and transit/auto speed ratio (CMP)
+3. Fast-trips / onboard survey / CHTS
+   - 3a. Transit path data
+   - 3b. Transit link data
+4. SWITRS incident data
+5. Countywide VMT estimates (Caltrans countywide counts)
+6. Count data (Count Dracula? PeMS, SFCTA, SFMTA)
+
 - Need to discuss subtasks written up on wiki: [[task 1 | Task 1: Review Data]] [[task 2 | Task 2: Design Warehouse]]
 
 ### Data review questions / issues
