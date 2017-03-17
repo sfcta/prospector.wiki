@@ -1,0 +1,11 @@
+## PSRC
+- No data warehouse currently, but they are working with consultants to build something in the next 2 years
+- They have a single-purpose MS SQL Server for an ESRI Geodatabase -- used only for travel model networks. Staff are afraid of it, just a couple "experts" on staff know how it works. It's a silo. Most analysts work around it or ignore it.
+- They use both Tableau and R/Shiny and for data dashboards, but there is no underlying central database. They import model outputs into the systems manually (well, using scripts). Examples:
+  - Equity metrics for travel model runs: https://public.tableau.com/profile/psrc.data#!/vizhome/Sonar-Equity-New/Equity
+  - Land use summaries: https://public.tableau.com/profile/psrc.data#!/vizhome/Sonar_0/RGCsandMICs
+  - They also use R/Shiny for Urbansim model outputs but those are behind the firewall.
+ 
+## SANDAG
+- Has a Microsoft SQL-Server system; built in-house. 
+- Apparently a "database savant" designed their data schema, and they are now trying to untangle it for regular users?
