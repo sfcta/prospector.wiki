@@ -6,6 +6,7 @@
 - [[Meeting Notes]]
 
 #### [[Task 1: Review Data]]
+- [[Dataset Assessment Template]]
 
 #### [[Task 2: Design Warehouse]]
 - [[Software and Tools]]
