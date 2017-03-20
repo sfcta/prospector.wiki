@@ -2,16 +2,16 @@ The main deliverable for Task 2 is the design of a data warehouse structure and 
 
 These tasks will be flexible, based on findings from Task 1, our continuing conversations and research, as well as findings from straw-man implementations.
 
-| Status | Sub-task |
-| --- | --- |
-🔹 | Identify candidate software tools (focusing on open source solutions when possible)
-⚪️ | Review practices at other agencies
-⚪️ | Evaluate the fit of CMP and DTA datasets with the candidate tools
-⚪️ | Evaluate the fit of long-term datasets with candidate tools
-⚪️ | Propose initial database structure: "Dimension" tables and "Fact" tables
-⚪️ | Build straw-man mockups of warehouse platform as necessary
-⚪️ | Explore, revise, iterate
-⚪️ | Summarize initial data warehouse design proposal
+| Status | Sub-task | Due | Who |
+| --- | --- | --- | --- | 
+🔹 | Identify candidate software tools (focusing on open source solutions when possible) | Mar 31 | BC |
+⚪️ | Review practices at other agencies | Mar 31 | BC,DD,BS |
+⚪️ | Evaluate the fit of CMP and DTA datasets with the candidate tools | Apr 7 | BC |
+⚪️ | Evaluate the fit of long-term datasets with candidate tools | Apr 14 | BC |
+⚪️ | Propose initial database structure: "Dimension" tables and "Fact" tables | Apr 21 | BC,DD,BS |
+⚪️ | Build straw-man mockups of warehouse platform as necessary | Apr 21 | BC,DD,BS |
+⚪️ | Explore, revise, iterate | Ongoing | BC,DD,BS |
+⚪️ | Summarize initial data warehouse design proposal | Apr 30 | BC,DD |
 
 ⚪️to-do&nbsp; 🔹in-progress&nbsp; ✅complete
 
