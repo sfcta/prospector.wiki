@@ -14,7 +14,9 @@ Dataset: xxxxx
 
 ## Data Records & Format
 - How large is one set of the data?
-- Column detail: is each 
+- Column detail: a database will require each column to have a very specific defined TYPE.
+- Missing data: how are missing cells recorded? (By column, if need be)
+
 
 ## Updates & Upkeep
 - How often is new data delivered & available?
