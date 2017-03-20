@@ -11,6 +11,7 @@ Dataset: xxxxx
 - Where does it live now? (on the network drive)
 - How is it managed: subfolders? file naming? etc
 - Who at SFCTA is in charge of it
+- What are the QA/QC steps involved when it is received?
 
 ## Data Records & Format
 - How large is one set of the data?
