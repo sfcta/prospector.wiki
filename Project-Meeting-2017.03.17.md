@@ -5,7 +5,8 @@ Links to (likely) software packages are up at [[Software and Tools]]
 - Google Drive shared folder set up [here](https://drive.google.com/drive/folders/0B1vydk_MXcKFTVoxX09xbHcwYW8)
 - Billy worked on the Project Wiki, added front page, task lists, etc
 
-### Use case review questions / issues
+### Data sets, in order of importance:
+
 1. LOS monitoring data (CMP)
 2. Transit speed, speed reliability, and transit/auto speed ratio (CMP)
 3. Fast-trips / onboard survey / CHTS
@@ -16,7 +17,7 @@ Links to (likely) software packages are up at [[Software and Tools]]
 6. Count data (Count Dracula? PeMS, SFCTA, SFMTA)
 
 ### Data review questions / issues
-- Need to discuss subtasks written up on wiki: [[task 1 | Task 1: Review Data]] [[task 2 | Task 2: Design Warehouse]]
+- Discussed subtasks written up on wiki: [[task 1 | Task 1: Review Data]] [[task 2 | Task 2: Design Warehouse]]
 - Billy started a [best-practices document](https://docs.google.com/a/okbecause.com/document/d/1QceAjO5b3RvOdJ_fPY8ggZLuMmByEgLxTIMN-3413ss/edit?usp=sharing) -- just a bare outline so far.
 - How do we learn about best practices for acquisition and maintenance?
 - Joe says managing CMP metrics have already been thought about at SFCTA. Who do I need to connect with?
@@ -30,3 +31,10 @@ Links to (likely) software packages are up at [[Software and Tools]]
 ### Other questions
 - Shall we add dates to tasks?
 - Who at SFCTA will help with these tasks, and how?
+
+## Follow-ups post-meeting
+- Billy will add dates & owners to subtasks in Tasks 1 and 2
+- Bhargava will get us sample datasets
+- Get Jayne involved!
+- Billy and Diana will start work on assessing datasets
+
