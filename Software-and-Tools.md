@@ -1,21 +1,27 @@
 ## Software plumbing / building blocks
 
-**[CKAN](https://ckan.org/)** - The best open-source data warehouse out there. 
-  - It appears like http://shrp2archive.org uses CKAN
+**[CKAN](https://ckan.org/)** - The best open-source data warehouse out there. A "data warehouse" is a *portal*, a front-end to your organization's data. The data itself can sit on a database server, or CKAN can also serve up Excel files or anything else you want to upload to it. We're going with a database backend for the major datasets because we need flexibility and the datasets (especially from Fast-trips) are pretty big.
+  - It appears that http://shrp2archive.org uses CKAN
+  - Used by http://data.gov and many other big data portals out there
 
-**[Docker](https://www.docker.com/)** - Containerization/virtualization platform.
+**[OpenGeo Suite](http://opengeo.org)** - A full geospatial database implementation. OpenGeo is merely a "wrapper" around the best-of-breed open source components; it's fully supported by BoundlessGeo -- as in, you can hire them and get support contracts. OpenGeo Suite is free unless you go for the "enterprise" option, which is overkill for our project. OpenGeo is a wrapper around several products that are designed to work together:
+  - [PostgreSQL](https://www.postgresql.org/) - *Pronounced "post-gress"*. The most advanced open-source database. It is really the only choice if you want a fully geospatial open-source database. PostgreSQL is quite comparable in power to MS SQL Server and Oracle. Most of the internet runs on PostgreSQL.
+  - [PostGIS](http://postgis.net/) - *Pronounced "post-djiss"*. The Geospatial add-on extension for the PostgreSQL database. PostGIS enables a huge variety of server-backed geospatial database queries and joins, e.g. which parcels are within X miles of a station; how many miles of road are in San Francisco; etc. 
+  - [GeoServer](http://geoserver.org/) - Serves up PostGIS shapes for importing into web maps. GeoServer produces the geographic "layers" that end up on your map.
+  - [GeoWebCache](http://www.geowebcache.org/) - GeoWebCache just speeds things up by serving up pre-rendered map tiles if they've already been created. 
 
-**[OpenGeo Suite](http://opengeo.org)** - A full-stack GIS implementation. Contains:
-  - [PostgreSQL](https://www.postgresql.org/) - Advanced open-source database
-  - [GeoServer](http://geoserver.org/) - Works with CKAN to publish map data
-  - [PostGIS](http://postgis.net/) - Geospatial add-on for Postgres
-  - [GeoWebCache](http://www.geowebcache.org/) - Map tile cache (speeds things up)
-  - [QGis](http://qgis.org) - Desktop GIS software app -- similar to ESRI ArcGIS.
+**[QGis](http://qgis.org)** - Desktop GIS software app, similar to ESRI ArcGIS. You do not need to switch to QGis to use the OpenGeo suite of tools, but they do work well together.
+
+**[Docker](https://www.docker.com/)** - Containerization/virtualization platform. We will only be using Docker during system development to compartmentalize the various systems from each other. It is not currently "best practice" to use Docker in actual production since the platform is new. But it makes development easier. Production will be based on virtual servers or real server hardware. 
 
 ## Visualization toolkits
+There are a TON of data visualization toolkits out there!! Here are the ones I'm familiar with.
 
-**[Leaflet](http://leafletjs.com/)** - web-based mapping toolkit
+**[Leaflet](http://leafletjs.com/)** - Lightweight web-mapping toolkit. Leaflet can be used to embed an interactive map on any web page. It can pull base maps from many different sources, and you can layer data on top of the base map from hard-coded JSON, from PostGIS/GeoServer queries, etc. 
 
-**[Seaborn](https://seaborn.pydata.org/examples/)** - Python-based visualization toolkit
+**[Seaborn](https://seaborn.pydata.org/examples/)** - Static data visualization library for Python. Easily create beautiful scatterplots, chord diagrams, and other great 2D static plots. You'll get a PNG image file, not an interactive experience. Check out the [Seaborn gallery](http://seaborn.pydata.org/examples/)!
 
-**[Shiny](https://shiny.rstudio.com/)** - R-based web visualization toolkit
+**[Bokeh](http://bokeh.pydata.org/en/latest/)** - Interactive data visualization library for Python. A little more work but you get a fully interactive data graphic which can be embedded in web pages. Check out the [Bokeh gallery](http://bokeh.pydata.org/en/latest/docs/gallery.html)!
+
+**[Shiny](https://shiny.rstudio.com/)** - R-based web visualization toolkit. You can build entire data "dashboard" websites using a Shiny server.
+
