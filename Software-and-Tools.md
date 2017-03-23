@@ -17,11 +17,10 @@
 ## Visualization toolkits
 There are a TON of data visualization toolkits out there!! Here are the ones I'm familiar with.
 
-**[Leaflet](http://leafletjs.com/)** - Lightweight web-mapping toolkit. Leaflet can be used to embed an interactive map on any web page. It can pull base maps from many different sources, and you can layer data on top of the base map from hard-coded JSON, from PostGIS/GeoServer queries, etc.
-
-**[Seaborn](https://seaborn.pydata.org/examples/)** - Static data visualization library for Python. Easily create beautiful scatterplots, chord diagrams, and other great 2D static plots. You'll get a PNG image file, not an interactive experience. Check out the [Seaborn gallery](http://seaborn.pydata.org/examples/)!
-
-**[Bokeh](http://bokeh.pydata.org/en/latest/)** - Interactive data visualization library for Python. A little more work but you get a fully interactive data graphic which can be embedded in web pages. Check out the [Bokeh gallery](http://bokeh.pydata.org/en/latest/docs/gallery.html)!
-
-**[Shiny](https://shiny.rstudio.com/)** - R-based web visualization toolkit. You can build entire data "dashboard" websites using a Shiny server.
+| Tool | Description |
+|------|-------------|
+| ![Leaflet](http://leafletjs.com/examples/quick-start/thumbnail.png) | **[Leaflet](http://leafletjs.com/)** - Lightweight web-mapping toolkit. Leaflet can be used to embed an interactive map on any web page. It can pull base maps from many different sources, and you can layer data on top of the base map from hard-coded JSON, from PostGIS/GeoServer queries, etc. |
+| ![Seaborn](https://seaborn.pydata.org/_static/scatterplot_matrix_thumb.png) | **[Seaborn](https://seaborn.pydata.org/examples/)** - Static data visualization library for Python. Easily create beautiful scatterplots, chord diagrams, and other great 2D static plots. You'll get a PNG image file, not an interactive experience. Check out the [Seaborn gallery](http://seaborn.pydata.org/examples/)! |
+| ![Bokeh](http://bokeh.pydata.org/static/movies_t.png) | **[Bokeh](http://bokeh.pydata.org/en/latest/)** - Interactive data visualization library for Python. A little more work but you get a fully interactive data graphic which can be embedded in web pages. Check out the [Bokeh gallery](http://bokeh.pydata.org/en/latest/docs/gallery.html)! |
+| ![Shiny](https://shiny.rstudio.com/gallery/images/thumbnails/superzip-example.png) | **[Shiny](https://shiny.rstudio.com/)** - R-based web visualization toolkit. You can build entire data "dashboard" websites using a Shiny server. |
 
