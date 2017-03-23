@@ -11,7 +11,7 @@
 - Billy did some initial test install of the [OpenGeo](http://www.opengeo.org/) platform 
 
 ## On Deck
-- More research on other agencies -- PSRC, Portland Metro, SANDAG info here: [[Findings from Other Agencies]]. Especially thinking about best approach for data for acquisition and maintenance
+- More research on other agencies -- PSRC, Portland Metro, SANDAG info here: [[Findings from Other Agencies]]. (Jayne added two more: SF Dept of Public Health and UCLA Lewis Center.) Especially thinking about best approach for data for acquisition and maintenance
 - Billy & Diana working w/SFCTA to fully understand CMP and Fast-Trips datasets
 - Billy kicking the tires of the virtual servers & OpenGeo components
 
