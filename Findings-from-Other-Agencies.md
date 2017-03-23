@@ -21,3 +21,10 @@
 - Apparently a "database savant" designed their data schema, and they are now trying to untangle it for regular users?
 - Data table structure may be a useful starting point -- but in my opinion it is clearly overengineered. Simple is better -- for performance reasons, you don't want to overdo multiple "joins".
 
+## SF Dept of Public Health
+- City demographics and infrastructure; SWITRS data
+http://transbasesf.org/transbase/
+
+## UCLA Lewis Center
+- Transit network and accessibility data
+http://revision.lewis.ucla.edu/
