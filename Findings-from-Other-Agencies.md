@@ -23,8 +23,10 @@
 
 ## SF Dept of Public Health
 - City demographics and infrastructure; SWITRS data
+
 http://transbasesf.org/transbase/
 
 ## UCLA Lewis Center
 - Transit network and accessibility data
+
 http://revision.lewis.ucla.edu/
