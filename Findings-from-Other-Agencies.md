@@ -9,6 +9,7 @@
 ## Portland Tri-Met (transit operator)
 - Huge proponents of the OpenGeo/GeoServer/PostgreSQL open source GIS stack.
 - They put *everything* in one giant database -- even accounting, finance, HR/payroll, APC data, AVL data... EVERYTHING. And they say that it reaps huge rewards, because they can connect things like which bus drivers are on which routes and connect that to performance data. Yowza!!
+- But they don't publish much. No data warehouse portal, just a list of available shapefiles and developer APIs [here](https://developer.trimet.org/gis/)
 
 ## Portland Metro 
 - ESRI geodatabase and MS SQL Server stack on the back end
