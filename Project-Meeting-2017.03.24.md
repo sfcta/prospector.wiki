@@ -11,7 +11,7 @@
 - Billy did some initial test install of OpenGeo platform -- check it out [[here]], we'll go over it during the call
 
 ## On Deck
-- More research on other agencies -- PSRC, Portland Metro, SANDAG info [[here]]. Especially thinking about best approach for data for acquisition and maintenance
+- More research on other agencies -- PSRC, Portland Metro, SANDAG info here: [[Findings from Other Agencies]]. Especially thinking about best approach for data for acquisition and maintenance
 - Billy & Diana working w/SFCTA to fully understand CMP and Fast-Trips datasets
 - Billy kicking the tires of the virtual servers & OpenGeo components
 
