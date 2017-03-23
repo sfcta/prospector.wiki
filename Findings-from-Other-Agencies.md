@@ -14,7 +14,7 @@
 ## Portland Metro 
 - ESRI geodatabase and MS SQL Server stack on the back end
 - ArcGIS Online used for webmapping and warehouse front-end
-
+- A bit out of scope, but related: they have excellent [developer APIs](http://gis.oregonmetro.gov/).
 
 ## SANDAG
 - Has a Microsoft SQL-Server system; built in-house. 
