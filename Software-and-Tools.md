@@ -17,7 +17,7 @@
 ## Visualization toolkits
 There are a TON of data visualization toolkits out there!! Here are the ones I'm familiar with.
 
-**[Leaflet](http://leafletjs.com/)** - Lightweight web-mapping toolkit. Leaflet can be used to embed an interactive map on any web page. It can pull base maps from many different sources, and you can layer data on top of the base map from hard-coded JSON, from PostGIS/GeoServer queries, etc. 
+**[Leaflet](http://leafletjs.com/)** - Lightweight web-mapping toolkit. Leaflet can be used to embed an interactive map on any web page. It can pull base maps from many different sources, and you can layer data on top of the base map from hard-coded JSON, from PostGIS/GeoServer queries, etc.
 
 **[Seaborn](https://seaborn.pydata.org/examples/)** - Static data visualization library for Python. Easily create beautiful scatterplots, chord diagrams, and other great 2D static plots. You'll get a PNG image file, not an interactive experience. Check out the [Seaborn gallery](http://seaborn.pydata.org/examples/)!
 
