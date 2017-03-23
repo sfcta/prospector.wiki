@@ -9,6 +9,7 @@
 - Billy and Diana are starting to review datasets. Will need to ask Bhargava and Jayne for help on deciphering some of the details
 - Added more detail to [[Software and Tools]] page -- everyone, please read it.
 - Billy did some initial test install of the [OpenGeo](http://www.opengeo.org/) platform 
+  - Here's an embedded map on the intranet: http://intranet2.sfcta.org/Modeling/DataWarehouse
 
 ## On Deck
 - More research on other agencies -- PSRC, Portland Metro, SANDAG info here: [[Findings from Other Agencies]]. (Jayne added two more: SF Dept of Public Health and UCLA Lewis Center.) Especially thinking about best approach for data for acquisition and maintenance
