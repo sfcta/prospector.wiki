@@ -16,6 +16,9 @@
 - ArcGIS Online used for webmapping and warehouse front-end
 - A bit out of scope, but related: they have excellent [developer APIs](http://gis.oregonmetro.gov/).
 
+## Portland State University - PORTAL
+- Official transportation data archive for the Portland-Vancouver Metropolitan region (http://portal.its.pdx.edu/)
+
 ## SANDAG
 - Has a Microsoft SQL-Server system; built in-house. 
 - Apparently a "database savant" designed their data schema, and they are now trying to untangle it for regular users?
