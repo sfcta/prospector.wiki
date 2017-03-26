@@ -2,6 +2,8 @@
 
 Since everything is computer-generated, it looks like consistency is going to be really easy (unlike CMP).
 
+* Fast-trips data dictionary is at https://github.com/osplanning-data-standards/dyno-path/tree/dev
+
 The main question I have is about workflow. Can you envision ever wanting to process individual fast-trip records in SQL itself? Or is it more likely that you'll always export the data back out to Python or R? If we can just store the CSV files as blobs instead of mapping out the whole SQL column structure, it would save a ton of work... but only if you'd **never** want to dig into the records while they're *inside* the database. 
 
 Said another way: I'm imagining doing a lot of work to fold five CSV files into five database tables, and then as analysts, you'd end up always wanting to export the run back out to CSV before you do anything with it... in which case, why not just save the files as database blobs? 
