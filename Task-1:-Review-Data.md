@@ -12,4 +12,6 @@ The main deliverable for Task 1 is a memo summarizing the target datasets, an ap
 ⚪️to-do&nbsp; 🔹in-progress&nbsp; ✅complete
 
 
+- [[Data Assessment - CMP data]]
+- [[Data Assessment - Fast-Trips]]
 
