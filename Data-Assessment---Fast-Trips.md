@@ -8,6 +8,7 @@ Said another way: I'm imagining doing a lot of work to fold five CSV files into 
 
 Other questions:
 
+- My understanding is that CHTS data is under privacy restrictions. We need to talk about whether these can be in the database -- and whether the public (or even if I) should have access to it.
 - You said I should look at =pathset_links.csv= and =pathset_paths.csv=. Are those the only two files ever used from the model outputs? Most of the other CSV files are pretty small and could also be stored, if they will be needed
 - Except for =veh_trips.csv= and =pathset_mappoints.csv=. Those are pretty big and if we can drop them, it would help us keep the database size down. Are they needed?
 - How are model outputs currently analyzed? 
