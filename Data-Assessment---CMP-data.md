@@ -13,3 +13,4 @@
   - *Bhargav: older versions of CMP data could be handled outside the data warehouse. Only the latest versions should be used.*
 - Do we need to assess the data/structure for all contents in our target files, or do we only focus on the data table(s) of particular interest for this exercise?
   - *Billy: I think we just want to focus on the data tables themselves?*
+  - *Bhargav: Yes, we need to make sure all the metrics reported/tracked in Q:\CMP\CMPSF 2015\Final\CMP_2015_FINAL.pdf are in the database. We must note that other CMP datasets would go into the warehouse in the future - SWITRS, mainline and intersection counts etc. *
