@@ -7,6 +7,8 @@
 
 #### [[Task 1: Review Data]]
 - [[Dataset Assessment Template]]
+- [[Dataset Assessment CMP Data]]
+- [[Dataset Assessment Fast-trips]]
 
 #### [[Task 2: Design Warehouse]]
 - [[Software and Tools]]
