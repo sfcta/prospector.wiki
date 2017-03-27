@@ -10,5 +10,6 @@
 - What about handling old versions of data that seem to have been subsequently been revised / superseded, e.g.:
   - In the 2015 Task 11 folder, do we care about the file 2013 LOS Monitoring Results, original and updated.xlsx).
   - In Task 13 folder, do we need both v1.0 and v2.0?
+  - *Bhargav: older versions of CMP data could be handled outside the data warehouse. Only the latest versions should be used.*
 - Do we need to assess the data/structure for all contents in our target files, or do we only focus on the data table(s) of particular interest for this exercise?
   - *Billy: I think we just want to focus on the data tables themselves?*
