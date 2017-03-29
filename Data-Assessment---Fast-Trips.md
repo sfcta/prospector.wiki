@@ -11,7 +11,7 @@ Said another way: I'm imagining doing a lot of work to fold five CSV files into 
 *Bhargav:*
 - *This can be expanded into a general design question for the data warehouse. How disaggregate should our tables be in the data warehouse? Do we have only processed and/or summarized data tables in the database and store all disaggregate data as flat files?*
 - *In future we want ABM run outputs too in the data warehouse. Billy suggested as a tiered approach where a few (a dozen or two?) complete runs are stored in the database while only summarized outputs are stored for the older runs. Older full runs could either be stored on backup drives on-site or the cloud.*
-- *Another question I have is what should ideally be the process for summarizing disaggregate data stored in the database? Should we develop a good library of SQL scripts or export the data out and use Python/pandas or some combination of the two?
+- *Another question I have is what should ideally be the process for summarizing disaggregate data stored in the database? Should we develop a good library of SQL scripts or export the data out and use Python/pandas or some combination of the two?*
 
 Other questions:
 
