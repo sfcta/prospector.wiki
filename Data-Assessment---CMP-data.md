@@ -3,10 +3,12 @@
 - How far back should we go within the CMP folder?  The 2015 files include some prior year data, so we could start with that folder and organize ourselves for updates going forward, but there may be reasons to look backwards at this stage.
   - *Billy: I think we want to go all the way back to 2001, right? So we'll need to verify the data is consistent across those years...*
   - *Bhargav: The previous years' data in 2015 folder should be accurate. In case where numbers have changed due to change in methodology, the numbers using latest methods should be used.*
+  - *Joe: Yes, include previous years' data, as far back as available.*
 - Are we storing and displaying only the synthesized results, or do we also need to worry about capturing the individual runs & raw data, e.g.:
   - For auto speeds (In CMP > 2015...> Task 11...), the file Floating Car Results 2015 v1.0_WentToLOSF.xlsx has a tab labeled "Run Times", in addition to "Aggregated Results"
   - For the transit speeds files, do we have to do anything with the APC data?
   - *Bhargav: For CMP no raw data needs to go into the data warehouse. Hopefully, fewer floating cars runs need to be done in the future. We need to figure out an approach for APC data since we need that for other applications (Fast-Trips, CHAMP validation, TNC studies etc.).*
+  - *Joe: Agree that no raw LOS data needs to go into the data warehouse. Would like to better define use cases for APC data. Transit reliability effort implies incorporation of detailed data, but some preprocessing certainly expected / required.*
 - What about handling old versions of data that seem to have been subsequently been revised / superseded, e.g.:
   - In the 2015 Task 11 folder, do we care about the file 2013 LOS Monitoring Results, original and updated.xlsx).
   - In Task 13 folder, do we need both v1.0 and v2.0?
