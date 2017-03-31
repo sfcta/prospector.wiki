@@ -19,12 +19,15 @@
 
 
 ## Source of Data
-- Who owns it?
-  - SFCTA acquires all data directly from sources below.
 - Where does it come from?
-  - Link speed data: purchased from INRIX
-  - Floating car runs: conducted by [VENDOR]
-  - Data from both sources is processed/manipulated by consultants and SFCTA staff into final table needed in DW.
+  - LOS data is generated through the work of a consultant team under contract to SFCTA (e.g., Iteris+Veritech)
+  - **Link speed data**: consultant team downloads raw data directly from INRIX via MTC's license.
+  - **Floating car runs**: physical runs are conducted by consultant team.
+- Who owns it?
+  - Data from both sources is manipulated by consultants with scripts to create final table of processed results.
+  - **Link speed data**: SFCTA receives only processed outputs from consultants; raw data and scripts not currently provided.
+  - **Floating car runs**: SFCTA receives a summary of run results as an Excel file, but this will not be included in DW.
+  - A note on the INRIX data -- One of the reasons consultants have been used for this part of the effort is that INRIX periodically changes the definition of its unit of analysis (called Traffic Message Channels of TMCs), which then requires an analyst to re-work the calculations that assemble the TMCs into the segments of interest for CMP reporting.
 
 ## Current data handling
 - Where does it live now? (on the network drive)
@@ -34,7 +37,7 @@
   - Within each sub-folder, organization varies, depending on exact scope of work for consultant that year.
   - Our target will be 2015 data, which has three sub-folders of interest
 - Who at SFCTA is in charge of it
-  - Bhargava Sana?  Drew Cooper?
+  - For 2017, Bhargava Sana will lead the effort.  Drew Cooper has been involved in recent years.
 - What are the QA/QC steps involved when it is received?
   - General review of consultant work for quality & completeness, but no formal validation at this time.  
 
@@ -46,10 +49,10 @@
 
 ## Updates & Upkeep
 - How often is new data delivered & available?
-  - Once every two years, as part of formal CMP process.
-  - QUESTION: Is INRIX data available to be acquired on a more frequent schedule?  Would SFCTA ever want to add to their collection beyond the CMP function?
+  - LOS results are delivered once every two years, as part of the formal CMP process.
+  - *Note for future DW development: INRIX link speed data is available from MTC more frequently than biennially, but at this time, storing and displaying the fine-grained link data is a very low priority use case.  In addition, SFCTA does not (yet?) have access to the scripts needed to process the raw data into a more useful form.* 
 - Does existing data get corrected/updated after arrival?
-  - Yes, mostly due to changes in calculation methodology.  If this happens, new data should replace old.
+  - Yes, mostly due to minor changes in calculation methodology.  If this happens, new data should replace old.
 
 ## Privacy
 - Does any aspect of this dataset have potential privacy issues?
