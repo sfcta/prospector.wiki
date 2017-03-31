@@ -16,3 +16,32 @@
 - Do we need to assess the data/structure for all contents in our target files, or do we only focus on the data table(s) of particular interest for this exercise?
   - *Billy: I think we just want to focus on the data tables themselves?*
   - *Bhargav: Yes, we need to make sure all the metrics reported/tracked in Q:\CMP\CMPSF 2015\Final\CMP_2015_FINAL.pdf are in the database. We must note that other CMP datasets would go into the warehouse in the future - SWITRS, mainline and intersection counts etc.*
+
+
+## Source of Data
+- Who owns it?
+- Where does it come from?
+
+## Current data handling
+- Where does it live now? (on the network drive)
+- How is it managed: subfolders? file naming? etc
+- Who at SFCTA is in charge of it
+- What are the QA/QC steps involved when it is received?
+
+## Data Records & Format
+- How large is one set of the data?
+- Column detail: a database will require each column to have a very specific defined TYPE.
+- Missing data: how are missing cells recorded? (By column, if need be)
+
+
+## Updates & Upkeep
+- How often is new data delivered & available?
+- Does existing data get corrected/updated after arrival?
+
+## Privacy
+- Does any aspect of this dataset have potential privacy issues?
+- If so are there current practices for hiding records/merging cells etc?
+
+## Meta Stuff
+- Are there any issues with the current setup needing attention, that might be in scope as long as we're in there doing stuff anyway?
+- Other notes & findings
