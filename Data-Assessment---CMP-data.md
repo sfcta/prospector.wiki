@@ -20,27 +20,42 @@
 
 ## Source of Data
 - Who owns it?
+  - SFCTA acquires all data directly from sources below.
 - Where does it come from?
+  - Link speed data: purchased from INRIX
+  - Floating car runs: conducted by [VENDOR]
+  - Data from both sources is processed/manipulated by consultants and SFCTA staff into final table needed in DW.
 
 ## Current data handling
 - Where does it live now? (on the network drive)
+  - Planning Files on SFCTA Server [O:\CMP\LOS]
 - How is it managed: subfolders? file naming? etc
+  - One sub-folder for each year that monitoring is conducted; roughly every two years.
+  - Within each sub-folder, organization varies, depending on exact scope of work for consultant that year.
+  - Our target will be 2015 data, which has three sub-folders of interest
 - Who at SFCTA is in charge of it
+  - Bhargava Sana?  Drew Cooper?
 - What are the QA/QC steps involved when it is received?
+  - General review of consultant work for quality & completeness, but no formal validation at this time.  
 
 ## Data Records & Format
 - How large is one set of the data?
+  - Small, typically < 10MB
 - Column detail: a database will require each column to have a very specific defined TYPE.
 - Missing data: how are missing cells recorded? (By column, if need be)
 
-
 ## Updates & Upkeep
 - How often is new data delivered & available?
+  - Once every two years, as part of formal CMP process.
+  - QUESTION: Is INRIX data available to be acquired on a more frequent schedule?  Would SFCTA ever want to add to their collection beyond the CMP function?
 - Does existing data get corrected/updated after arrival?
+  - Yes, mostly due to changes in calculation methodology.  If this happens, new data should replace old.
 
 ## Privacy
 - Does any aspect of this dataset have potential privacy issues?
+  - None identified.
 - If so are there current practices for hiding records/merging cells etc?
+  - N/A
 
 ## Meta Stuff
 - Are there any issues with the current setup needing attention, that might be in scope as long as we're in there doing stuff anyway?
