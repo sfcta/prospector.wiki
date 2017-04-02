@@ -1,4 +1,4 @@
-## Questions from Diana
+## Preliminary Questions
 
 - How far back should we go within the CMP folder?  The 2015 files include some prior year data, so we could start with that folder and organize ourselves for updates going forward, but there may be reasons to look backwards at this stage.
   - *Billy: I think we want to go all the way back to 2001, right? So we'll need to verify the data is consistent across those years...*
@@ -24,18 +24,22 @@
   - **Link speed data**: consultant team downloads raw data directly from INRIX via MTC's license.
   - **Floating car runs**: physical runs are conducted by consultant team.
 - Who owns it?
-  - Data from both sources is manipulated by consultants with scripts to create final table of processed results.
-  - **Link speed data**: SFCTA receives only processed outputs from consultants; raw data and scripts not currently provided.
-  - **Floating car runs**: SFCTA receives a summary of run results as an Excel file, but this will not be included in DW.
-  - A note on the INRIX data -- One of the reasons consultants have been used for this part of the effort is that INRIX periodically changes the definition of its unit of analysis (called Traffic Message Channels of TMCs), which then requires an analyst to re-work the calculations that assemble the TMCs into the segments of interest for CMP reporting.
+  - Data from both sources is manipulated by consultants with scripts to create final tables of processed results.
+  - **Link speed data**: SFCTA receives only processed outputs from consultants; raw INRIX data and scripts not currently provided as contract deliverables.
+  - **Floating car runs**: SFCTA receives a summary of individual run results in the Excel file that include the aggregated summaries, but the individual run data will not be included in the Data Warehouse.
 
 ## Current data handling
 - Where does it live now? (on the network drive)
-  - Planning Files on SFCTA Server [O:\CMP\LOS]
+  - Stored in the Planning folder on the SFCTA "gis" server [see O:\CMP]
+  - There are sub-folders for each year that CMP monitoring/reporting is conducted, which occurs roughly every two years.
+  - The files with the data of interest for this effort are named "LOS Monitoring YYYY"
+  - We will store and display historical data, but the files in the folder for 2015 contain columns for prior years' data, so our approach will be to focus on the folder **LOS Monitoring 2015**.
 - How is it managed: subfolders? file naming? etc
-  - One sub-folder for each year that monitoring is conducted; roughly every two years.
-  - Within each sub-folder, organization varies, depending on exact scope of work for consultant that year.
-  - Our target will be 2015 data, which has three sub-folders of interest
+  - Within each the LOS folder for each year, the sub-folder organization varies depending on the exact scope of work for the consultants that year.
+  - Within **LOS Monitoring 2015**, there are three sub-folders of interest.  The descriptions below were provided by Bhargava via email:
+    - **Task 11 LOS Monitoring** -- This has speeds on CMP segments and calculated LOS. Speeds mostly come from processed INRIX data but a few floating car runs are also conducted on segments that do not have reliable data from INRIX. These segments vary each year (Iteris does the relevant analysis). My hope is that the number of CMP segments that need floating car runs is decreasing each cycle (due to INRIX data getting better). I will be closely working with Iteris during CMP 2017 cycle and will gain a better understanding of the processes involved.
+    - **Task 12 Traffic Counts** -- We have started monitoring both mainline counts and intersection movements at important locations throughout the city. Ideally these counts would be regularly uploaded into Count Dracula. This folder has the summarized data but you can find it more detailed form here - O:\CMP\LOS Monitoring 2015\From Iteris\Task 12 Traffic Counts.  [*Note: Traffic Counts are a low-priority use case that will be handled separately, after we tackle LOS (above) and transit speeds (below).*]
+    - **Task 13 Transit Speeds** -- Transit speeds on CMP segments. This also has APC data we sent to Iteris along with documents describing the process used to derive transit speeds on CMP segments using APC data.
 - Who at SFCTA is in charge of it
   - For 2017, Bhargava Sana will lead the effort.  Drew Cooper has been involved in recent years.
 - What are the QA/QC steps involved when it is received?
@@ -43,14 +47,15 @@
 
 ## Data Records & Format
 - How large is one set of the data?
-  - Small, typically < 10MB
+  - Processed data files for LOS and transit speeds are extremely small, typically < 1MB
+  - Raw APC data used to generate transit speeds is ~3GB, but is not a priority use case.
+  - Traffic count files are < 2MB.
 - Column detail: a database will require each column to have a very specific defined TYPE.
 - Missing data: how are missing cells recorded? (By column, if need be)
 
 ## Updates & Upkeep
 - How often is new data delivered & available?
   - LOS results are delivered once every two years, as part of the formal CMP process.
-  - *Note for future DW development: INRIX link speed data is available from MTC more frequently than biennially, but at this time, storing and displaying the fine-grained link data is a very low priority use case.  In addition, SFCTA does not (yet?) have access to the scripts needed to process the raw data into a more useful form.* 
 - Does existing data get corrected/updated after arrival?
   - Yes, mostly due to minor changes in calculation methodology.  If this happens, new data should replace old.
 
@@ -63,3 +68,6 @@
 ## Meta Stuff
 - Are there any issues with the current setup needing attention, that might be in scope as long as we're in there doing stuff anyway?
 - Other notes & findings
+  - Background notes on the INRIX data:
+    1. One of the reasons that consultants have been needed for this part of the effort is that INRIX periodically changes the definition of its unit of analysis (called Traffic Message Channels, or TMCs), which then requires an analyst to re-work the calculations that assemble the TMCs into the segments of interest for CMP reporting.  
+    2. For future development, we should keep in mind that INRIX link speed data is available from MTC more frequently than biennially.  At this time, storing and displaying the fine-grained link data is a very low priority use case.  In addition, SFCTA does not (yet?) have access to the scripts that would be needed to process the raw data into a more useful form, but this may be a possibility in the long-term.
