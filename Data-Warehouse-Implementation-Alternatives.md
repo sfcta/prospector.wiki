@@ -27,7 +27,7 @@ Furthermore: my personal experience with the ESRI product portfolio has been rea
 
 ## Microsoft SQL Server + MS Business Intelligence (Analysis Services / Reporting Services)
 
-SFCTA asked for an open-source system, but it's important to note that non-open source systems exist and are competitive. The Microsoft business intelligence suite, based on MS SQL Server, is well-regarded, well-supported, and there is an enormous ecosystem of Microsoft-certified vendors who can help you build and maintain systems -- all for fees, of course, but many agencies say it's worth the investment.
+The Microsoft business intelligence suite, based around MS SQL Server, is well-regarded, well-supported, and there is an enormous ecosystem of Microsoft-certified vendors who can help you build and maintain systems -- all for fees, of course, but many agencies say it's worth the investment.
 
 * SANDAG is all-in on a Microsoft-based system. The upfront costs are enormous (tens of thousands of $$), but you get a complete turnkey database with lots of hooks into Excel & Access tools. SANDAG uses MS-SQL for their financial accounting, so the system cost is shared across departments.
 * Oregon Metro uses a MS-SQL backend database, connected to an ESRI geodatabase. They just switched to this system last year.
