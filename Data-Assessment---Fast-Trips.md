@@ -9,7 +9,8 @@ Dataset: Fast-Trips Model Outputs
   - However some of the datasets, such as the CHTS survey points, come from processed CHTS survey data.
 
 ## Current data handling
-- **Where does it live now?** On the network drives; generally on Q:\Gis somewhere. Lots of subfolders for the various runs
+- **Where does it live now?** On the network drives; generally on Q:\ drive, e.g. \\store\GIS\Model Development\FastTrips
+Gis somewhere. Lots of subfolders for the various runs
 - **Who at SFCTA is in charge of it?** Bhargava and Drew are the main creators of Fast-trips runs
 - **What are the QA/QC steps involved when it is received?** 
 
