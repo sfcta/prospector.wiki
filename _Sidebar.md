@@ -13,7 +13,8 @@
 #### [[Task 2: Design Warehouse]]
 - [[Software and Tools]]
 - [[Findings from Other Agencies]]
-- [[Data Warehouse Implementation Alternatives]]
+- [[Implementation Alternatives]]
+- [[Server Architecture]]
 
 #### [[Task 3: Data Protocols & Procedures]]
 
