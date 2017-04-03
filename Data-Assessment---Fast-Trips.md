@@ -10,7 +10,7 @@ Dataset: Fast-Trips Model Outputs
 
 ## Current data handling
 - **Where does it live now?** On the network drives; generally on Q:\Gis somewhere. Lots of subfolders for the various runs
-- **Who at SFCTA is in charge of it** Bhargava and Drew are the main creators of Fast-trips runs
+- **Who at SFCTA is in charge of it?** Bhargava and Drew are the main creators of Fast-trips runs
 - **What are the QA/QC steps involved when it is received?** 
 
 ## Data Records & Format
