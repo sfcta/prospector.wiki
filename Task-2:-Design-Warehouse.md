@@ -10,6 +10,7 @@ These tasks will be flexible, based on findings from Task 1, our continuing conv
 ⚪️ | Evaluate the fit of long-term datasets with candidate tools | Apr 14 | BC |
 ⚪️ | Propose initial database structure: "Dimension" tables and "Fact" tables | Apr 21 | BC,DD,BS |
 🔹 | Build straw-man mockups of warehouse platform as necessary | Apr 21 | BC,DD,BS |
+🔹 | Server Architecture | Apr 21 | BC |
 ⚪️ | Explore, revise, iterate | Ongoing | BC,DD,BS |
 ⚪️ | Summarize initial data warehouse design proposal | Apr 30 | BC,DD |
 
@@ -18,7 +19,8 @@ These tasks will be flexible, based on findings from Task 1, our continuing conv
 ---
 ### Subtask Notes
 
-* [[Software and Tools]] describes some candidate software tools
-* [[Data Warehouse Implementation Alternatives]] Comparing the big names in data warehousing
+* [[Software and Tools]] - describes some candidate software tools
+* [[Data Warehouse Implementation Alternatives]] - Comparing the big names in data warehousing
+* [[Server Architecture]] - The nuts and bolts of the warehouse server components: virtual machines, software buildout, etc
 
 
