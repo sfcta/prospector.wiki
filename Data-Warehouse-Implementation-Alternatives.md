@@ -10,6 +10,7 @@ Socrata was one of the first "start-up" type firms to crack the data warehouse m
 * Like Tableau, the product has some very specific capabilities which are shiny and useful, but there is almost no way to extend or modify the built in data analysis tools. 
 * No database "joins" across tables. Probably no big deal for CMP and Fast-trips tables -- or is it? This is their #1 customer complaint
 * Their #2 customer complaint is that it's difficult to import data into the system
+* https://socrata.com/
 
 However once you've got your data in their system, I hear great things from people saying it's got a nice interface and easy to use.
 
@@ -20,6 +21,7 @@ The huge player in geospatial analysis. Their products work with any database ba
 * Not open source
 * Huge customer base, giant ecosystem of products and support services
 * Each web map you create dings you for one of your licensing "credits". You can always buy more credits of course. We had one person devoted essentially full-time to ESRI licensing compliance.
+* http://www.esri.com/products/arcgis-capabilities/data-management
 
 Furthermore: my personal experience with the ESRI product portfolio has been really disheartening. Every step of the way we had licensing issues, and were constantly dealing with ESRI customer support for bugfixes and support. The fact that they have customer support is great, but the number of times we needed to use it was alarming.
 
