@@ -20,6 +20,9 @@ Gis somewhere. Lots of subfolders for the various runs
 - **Column detail** Fast-trips data format is documented at: https://github.com/osplanning-data-standards/dyno-path/tree/dev
 - **Missing data:** Since the datasets are computer-generated, there are no known issues with missing data.
 
+These are very large files, and we're still just dealing with small subsamples of the population. Given the size of the files, we need to have a discussion about *what exactly* SFCTA wants to do. An alternative to importing all of the model output data into the database would be having visualization/summarization scripts at the end of the model process produce datasets strictly for visualization. I (Billy) don't have enough familiarity with Fast-trips to know exactly how that would work. I'm just trying to avoid a situation where we import giant datasets into the database, just to export them out again and run summaries on them.
+
+
 ## Updates & Upkeep
 - **How often is new data delivered & available?** The model is run frequently. 
   - Storing every model run is likely to be unnecessary and burdensome
