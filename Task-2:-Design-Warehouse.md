@@ -6,7 +6,7 @@ These tasks will be flexible, based on findings from Task 1, our continuing conv
 | --- | --- | --- | --- | 
 🔹 | Identify candidate software tools (focusing on open source solutions when possible) | Mar 31 | BC |
 🔹 | Review practices at other agencies | Mar 31 | BC,DD,BS |
-⚪️ | Evaluate the fit of CMP and DTA datasets with the candidate tools | Apr 7 | BC |
+🔹 | Evaluate the fit of CMP and DTA datasets with the candidate tools | Apr 7 | BC |
 ⚪️ | Evaluate the fit of long-term datasets with candidate tools | Apr 14 | BC |
 ⚪️ | Propose initial database structure: "Dimension" tables and "Fact" tables | Apr 21 | BC,DD,BS |
 🔹 | Build straw-man mockups of warehouse platform as necessary | Apr 21 | BC,DD,BS |
