@@ -4,7 +4,7 @@ The main deliverable for Task 1 is a memo summarizing the target datasets, an ap
 | --- | --- | --- | --- | 
 ✅ | Get list of datasets from SFCTA | Mar 15 |BC|
 🔹 | Assess data formats: think about schema for importing into database | Mar 24 | BC,DD,BS |
-⚪️ | Consider longitudinal updates: how do we store & manage updated versions of these datasets? | Mar 24 | BC,BS,Jayne|
+🔹 | Consider longitudinal updates: how do we store & manage updated versions of these datasets? | Mar 24 | BC,BS,Jayne|
 🔹 | Learn about existing SFCTA data processes for target datasets: CMP and fast-trips | Mar&nbsp;29 | BC,DD,BS,BS,DT |
 ⚪️ | Devise proposed approach to expansion into eventual new datasets | Apr 3 | BC,BS |
 ⚪️ | Write up data management plan | Apr 7 | BC,DD |
