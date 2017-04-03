@@ -19,5 +19,6 @@ These tasks will be flexible, based on findings from Task 1, our continuing conv
 ### Subtask Notes
 
 * [[Software and Tools]] describes some candidate software tools
+* [[Data Warehouse Implementation Alternatives]] Comparing the big names in data warehousing
 
 
