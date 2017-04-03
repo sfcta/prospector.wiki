@@ -1,6 +1,3 @@
-Dataset: Fast-Trips Model Outputs
-=================================
-
 ## Source of Data
 
 - **Who owns it?** SFCTA
