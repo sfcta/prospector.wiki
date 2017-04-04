@@ -9,7 +9,8 @@ In the case where the dimensions themselves are changing, very smart people have
 * A long read but fascinating source is here: https://martinfowler.com/eaaDev/timeNarrative.html
 * The TL;DR version is that you can add just two timestamp fields to your dimension tables, which record when something occurred, and when you found out about the change, and that covers just about every case.
   - For example, if you have a person record and that person has a home address attached, and then the address changes, you can record the new address, when that address became the true address, and when you "found out about it". You need both if you want to answer questions like "Where did Bob live on April 1st" as well as "What address did we use when we sent Bob an invoice on April 15th?"
-  - I really don't think we need to grief over this. If we need to add the timestamp fields, it is easy to do so when necessary.
+
+I really don't think we need to grief over this. If we need to add the timestamp fields, it is easy to do so when necessary.
 
 ## Cross-sectional Updates
 
