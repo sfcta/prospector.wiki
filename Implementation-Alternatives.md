@@ -19,11 +19,8 @@ However once you've got your data in their system, I hear great things from peop
 Carto is essentially a "Pro" offering on top of PostgreSQL/PostGIS. They provide a nice interface, a clean API for opening up your data, and some nice builder tools. I haven't used it ever, because enterprise is not free. I hear it's worth the money. 
 
 - But I don't know how much it costs, it's behind a "Contact Us" link. I could contact them if you want to know pricing details. There is a free version which just uses public data, which I think exists so you can demo it and explore the features. 
-- The Carto "Builder" tool looks like a nice drag/drop way to set up dashboards without coding. Happy to download and explore that if you want.
-- Since it's based on PostGIS, things 
-
-
-
+- The [Carto "Builder" tool](https://carto.com/builder/) looks like a nice drag/drop way to set up dashboards without coding. Happy to download and explore that if you want.
+- Since it's based on PostGIS, it would probably be an easy upgrade path to Carto at some later date.
 
 ## [ESRI ArcSDE Geodatabase](http://www.esri.com/products/arcgis-capabilities/data-management)
 
