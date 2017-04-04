@@ -33,3 +33,53 @@ http://transbasesf.org/transbase/
 - Transit network and accessibility data
 
 http://revision.lewis.ucla.edu/
+
+## Philadelphia
+
+Philly just announced a "data store" migration from Socrata over to Carto. I emailed their tech lead and he is crazy excited about Carto.
+
+#### Background
+In our open data stack, the "data store" is the database where the data is hosted. It generates links to download the data
+ in multiple formats, and an API to integrate the data into applications. These links are added to OpenDataPhilly, the public catalog. The new data store will also provide links, which will be added to OpenDataPhilly in the same way.
+
+We initially used GitHub as the "data store," and, in 2014, we  switched to Socrata.
+ It helped us achieve our goals of providing consistent formats and APIs, and broadening the audience of open data by providing interactive visualizations alongside the raw data.
+
+But a huge amount of our data is geospatial in nature, and advanced geospatial analysis requires the data be hosted in
+ a geospatial database. So we had to set up a parallel data store for geospatial data: Esri's Open Data product on ArcGIS Online. This got the job done, but required us to setup and maintain two parallel data publishing processes.
+
+Both platforms have served us well, but each come with their own limitations, and maintaining two processes creates inefficiencies.
+ So we've decided to consolidate our open data publishing on a single data store:  Carto 
+(formerly known as CartoDB). It's an 
+open source platform that's essentially a PostgreSQL database with an API and user interface on top. It makes syncing data very easy on our side, supports advanced geospatial queries (via PostGIS), and offers some very impressive analysis tools.
+
+#### What's changing
+Datasets that are currently hosted on Socrata (the ones with data.phila.gov in the URL) have been migrated to Carto, and will no longer be available in Socrata (starting next week). We will migrate the ones hosted in Esri Open Data in a later phase, over a period of time.
+
+#### API changes
+Carto provides a powerful API that lets you query each dataset as if it were a PostgreSQL table (it is), and download it in many formats. It's even more powerful than what Socrata provided, but it uses a slightly different format.
+
+For those of you who have applications or scripts integrated against specific Socrata APIs, this would normally mean you'd
+ need to modify them to work with the equivalent Carto APIs. However, to ease this transition, we've built an open source  reverse proxy 
+to provide backwards compatibility. It sits at 
+data.phila.gov and translates Socrata-style API requests into Carto API requests and points them to the corresponding Carto dataset.
+
+We still recommend that you modify your integrations to point to the new Carto datasets, but the reverse proxy makes it
+ less urgent.
+
+#### Visualizations
+
+One of our favorite features Socrata provides in DataLens because it broadens the audience for open data by allowing users
+ to drill down into data and answer questions without having to download a giant spreadsheet. Unfortunately, these pages will be deactivated as we switch to Carto. However, we've built an open source tool called  VizWit 
+that provides most of the same functionality and works with multiple providers - including Carto. While it may not have all the polish of DataLens, we hope it will continue to make our open datasets more accessible, and we're excited at the prospect of community
+ contributions since it's  open source.
+
+#### What's not changing
+- The datasets will still be available in multiple download formats (even more, actually)
+- The datasets will still provide a powerful API
+- You'll still access all the datasets via OpenDataPhilly
+- We'll still accompany data releases with interactive visualizations
+
+#### Timeline & testing
+All the datasets have been migrated to Carto and are available under the data-test.phila.gov domain. Next week we'll point 
+data.phila.gov there as well, and update all the links in OpenDataPhilly.
