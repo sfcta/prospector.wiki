@@ -9,9 +9,21 @@ Socrata was one of the first "start-up" type firms to crack the data warehouse m
 * Since it's a cloud offering you don't need to worry about maintaining any of your own systems. Big plus.
 * Like Tableau, the product has some very specific capabilities which are shiny and useful, but there is almost no way to extend or modify the built in data analysis tools. 
 * No database "joins" across tables. Probably no big deal for CMP and Fast-trips tables -- or is it? This is their #1 customer complaint
+* Socrata's geospatial/mapping capabilities are brand-new and really bare-bones. Carto is going to eat them alive, according to my jaded friend who works at Socrata.
 * Their #2 customer complaint is that it's difficult to import data into the system
 
 However once you've got your data in their system, I hear great things from people saying it's got a nice interface and easy to use.
+
+## [CartoDB](https://carto.com/)
+
+Carto is essentially a "Pro" offering on top of PostgreSQL/PostGIS. They provide a nice interface, a clean API for opening up your data, and some nice builder tools. I haven't used it ever, because enterprise is not free. I hear it's worth the money. 
+
+- But I don't know how much it costs, it's behind a "Contact Us" link. I could contact them if you want to know pricing details. There is a free version which just uses public data, which I think exists so you can demo it and explore the features. 
+- The Carto "Builder" tool looks like a nice drag/drop way to set up dashboards without coding. Happy to download and explore that if you want.
+- Since it's based on PostGIS, things 
+
+
+
 
 ## [ESRI ArcSDE Geodatabase](http://www.esri.com/products/arcgis-capabilities/data-management)
 
