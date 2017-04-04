@@ -22,6 +22,19 @@ Carto is essentially a "Pro" offering on top of PostgreSQL/PostGIS. They provide
 - The [Carto "Builder" tool](https://carto.com/builder/) looks like a nice drag/drop way to set up dashboards without coding. Happy to download and explore that if you want.
 - Since it's based on PostGIS, it would probably be an easy upgrade path to Carto at some later date.
 
+## [Hadoop / Hive / Spark / Etc](https://hive.apache.org/)
+
+In the Big Data universe, things move very quickly but the Apache Hadoop ecosystem is the largest and most relevant open source platform for scalable, distributed computing. That isn't exactly what we're looking for; we're looking for a geospatial data analysis platform. However, Hadoop is worth knowing about, even if we don't use it.  Hadoop does everything the Big Data way: it's got a MapReduce framework, a SQL query tool, Redis data storage support, Amazon S3 connections, and a ton more. 
+
+The PostGIS database is viewed as old-school: a PostGIS database with a defined schema is considered less flexible than the NoSQL alternatives which are used at Google and Facebook for their social graphs and big tables. I don't think we need fast, nimble product changes in the face of competition: so I think it's okay to pick a stable boring database and build upon that.
+
+The learning curve for Hadoop is *enormous*, and the framework is not specifically tailored to geospatial stuff like we're doing. So... I don't think we want to go down this path just yet. I just want you to be aware of it as an alternative.
+
+Some useful links if you want to know more:
+- [How to learn Hadoop for free](http://www.johnwittenauer.net/how-to-learn-hadoop-for-free/) - blog post listing all the components you would need to learn to get up to speed on Hadoop
+- [Hadoop Home Page](http://hadoop.apache.org/)
+- [Apache Hive](https://hive.apache.org/) - data warehouse infrastructure. Creates an SQL-like interface on top of big data stored in Hadoop. 
+
 ## [ESRI ArcSDE Geodatabase](http://www.esri.com/products/arcgis-capabilities/data-management)
 
 The huge player in geospatial analysis. Their products work with any database backend; they're selling the geo-stuff on top of that. Now they sell cloud services too, but these are mostly products which add further lock-in to their existing products and scripting languages.
