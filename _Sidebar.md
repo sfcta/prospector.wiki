@@ -10,6 +10,7 @@
 - [[Data Assessment - CMP data]]
 - [[Data Assessment - Fast-Trips]]
 - [[Longitudinal Updates]]
+- [[Planning for New Datasets]]
 
 #### [[Task 2: Design Warehouse]]
 - [[Software and Tools]]
