@@ -79,15 +79,15 @@
 - Missing data: how are missing cells recorded? (By column, if need be)  
   - Blank cells typically indicate that data was not collected or available for a particular year and should remain as NULL.  In some cases, worksheets cells that appear empty are populated with formulas that return "" for missing values.
 - Worksheets to focus on: Data of interest is currently stored on multiple worksheets in this file.  SFCTA staff will help assemble into flat files after the data schema has been drafted.  
-  - HCM1985 AM: Contains the latest calculation of average speed and LOS rating in the AM Peak going back to 1991, calculated using the 1985 HCM formulas and definitions.  Values are generally pasted in, except for 2013 and 2015, which use lookups to the "Master" worksheets noted below.
-  - HCM1985 PM: Same as above, but for PM peak period.
-  - HCM2000: Same as two tabs above, except that data only goes back to 2000, and AM Peak and PM Peak columns are shown side-by-side for each year instead of on separate worksheets.
-  - Master (2015): Contains a formatted table displaying more data for each record than the multi-year summaries in the three worksheets noted above.  In particular, this sheet contains separate columns showing whether the speed value was obtained from INRIX or the Floating Car runs; the sample size for each speed calculation; LOS ratings displayed in separate columns for Arterials using 1985 HCM, Arterials using 2000 HCM and Freeway segments; and a calculation of travel time along the segment according to the average speed. 
-  - Master (2013): Same as worksheet above, but with 2013 data.
+  - HCM1985 AM -- Contains the latest calculation of average speed and LOS rating in the AM Peak going back to 1991, calculated using the 1985 HCM formulas and definitions.  Values are generally pasted in, except for 2013 and 2015, which use lookups to the "Master" worksheets noted below.
+  - HCM1985 PM -- Same as above, but for PM peak period.
+  - HCM2000 -- Same as two tabs above, except that data only goes back to 2000, and AM Peak and PM Peak columns are shown side-by-side for each year instead of on separate worksheets.
+  - Master (2015) -- Contains a formatted table displaying more data for each record than the multi-year summaries in the three worksheets noted above.  In particular, this sheet contains separate columns showing whether the speed value was obtained from INRIX or the Floating Car runs; the sample size for each speed calculation; LOS ratings displayed in separate columns for Arterials using 1985 HCM, Arterials using 2000 HCM and Freeway segments; and a calculation of travel time along the segment according to the average speed. 
+  - Master (2013) -- Same as worksheet above, but with 2013 data.
     - *Note: per 'Sheet Descriptions' tab, this tab now uses updated methodology for 2013.*
-- Additional data:  This file does *not* contain some items of interest for historical records earlier than 2013.  SFCTA staff will review historical files to identify the files that contain this information for historical years:
+- Additional data: This file does *not* contain some items of interest for historical records earlier than 2013.  SFCTA staff will review historical files to identify the files that contain this information for historical years:
   - The source of each speed record for 2009 and 2011, i.e., INRIX vs. Floating Car (all entries prior to 2009 are floating car only).
-  - Sample size for all records.
+  - Sample size for historical records.
   - Travel time can be calculated from other available fields, but we will need to confirm the timing of any changes in segment length.
   - Comment field, used to flag unusual results or causes of data anomalies.
     - *FOLLOW-UP: I could not find values of Standard Deviation within any of the auto speeds files in the **LOS Monitoring 2015** folder.  Is this calculated for transit only?*
@@ -100,20 +100,20 @@
 - Missing data: how are missing cells recorded? (By column, if need be)  
   - Some cells are empty, but several columns show a value of "NA" to indicate that data is not available.  These values should probably be converted to NULL.
 - Worksheets to focus on: Data of interest is currently stored on multiple worksheets in this file.  SFCTA staff will help assemble into flat files after the data schema has been drafted.  
-  - 2015_Transit_AM: For each CMP segment, presents average transit speed in 2015 (or NA if speed was not available), sample size used to derive the 2015 average, the standard deviation of the sample, and the 2013 average transit speed.
-  - 2015_Transit_LOS_PM: Same as above, but for PM peak.
+  - 2015_Transit_AM -- For each CMP segment, presents average transit speed in 2015 (or NA if speed was not available), sample size used to derive the 2015 average, the standard deviation of the sample, and the 2013 average transit speed.
+  - 2015_Transit_LOS_PM -- Same as above, but for PM peak.
 - Additional data:  This file does *not* contain some items of interest for historical records.  SFCTA staff will review historical files to identify the files that contain this information for historical years:
   - Sample size and standard deviation for 2013 and years prior.
   - Travel time can be calculated using other available fields, as long as we confirm when the length changed over time.
   - For 2015, the source is analysis of APC data.  Prior years' source may include other data sources.
-  - Transit speed files do not appear to include comments that are separate from those included in the auto speeds files.
+  - *Note: Transit speed files do not appear to include comments that are separate from those included in the auto speeds files.*
 
 ### Transit speeds file #2: O:\CMP\LOS Monitoring 2015\Task 13 Transit Speed Monitoring\Transit Speeds v2.0.xlsx
 - This file is an alternative presentation of the data contained in the previous file; it may be easier to work with, depending on the final database schema.
 - There is a single sheet displays values for AM Peak and PM Peak in separate columns side-by-side, instead of separate sheets.  Also, where data is unavailable, cells are empty/blank.  On the other hand, the file contains multiple header rows repeated throughout, likely to support hardcopy printing. 
 
 ### Transit speeds file #3: O:\CMP\LOS Monitoring 2015\Task 13 Transit Speed Monitoring\Transit Speeds v2.0 compare 2013 2015.xlsx
-- This file contains a good example of the derived values that we probably want to pre-calculate and store within the Data Warehouse for rapid retrieval:  
+- This file contains a good example of the derived values that we probably want to pre-calculate and store within the Data Warehouse for rapid retrieval:
    - Worksheet name: AllCMPSegments
    - Records: 245 total; first record in row 6
    - 16 columns in each record.  Excel worksheet contains both numerical values and formulas to calculate results.
