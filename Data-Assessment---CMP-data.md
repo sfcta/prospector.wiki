@@ -26,8 +26,9 @@
 - Who owns it?
   - Data from the sources above is manipulated by consultants with scripts to create final tables of processed results.
   - **Auto speed data**: For INRIX, SFCTA receives only processed outputs from consultants; raw TMC data and scripts are not currently provided as contract deliverables at this time.  For floating car runs, SFCTA receives a summary of individual run results in the Excel file that include the aggregated summaries, but the individual run data will not be included in the Data Warehouse anyway.
+    - *FUTURE FOLLOW-UP: At this time, SFCTA does not receive COV calculations for INRIX data.  Consider adding to future scope of work, for parity with transit speed analysis?*  
   - **Transit speed data**: SFCTA receives APC data from SFMTA [confirm?] and sends this to the consultant.  SFCTA receives a flat Excel file back with processed results; scripts are not currently provided as contract deliverables.
-    - *FOLLOW-UP: Look into options for regular updates of APC data, as appropriate for SFCTA use cases (TBD) and current or pending availability of data feed from external sources.*
+    - *FUTURE FOLLOW-UP: Look into options for regular updates of APC data, as appropriate for SFCTA use cases (TBD) and current or pending availability of data feed from external sources.*
 
 ## Current data handling
 - Where does it live now? (on the network drive)
@@ -64,10 +65,13 @@
 | Length | float | Dist, Distance, Old Dist., 2006 Dist | CMP segment length, in miles * |  
 | Class 1985 | string | Class | indicates the roadway facility type according to the 1985 HCM definitions; values may be an Arabic numeral, a Roman numeral, or the text "Fwy" + |
 | Class 2000 | string | Class, HCM 2000 Class | indicates the roadway facility type according to the 2000 HCM definitions; values may be an Arabic numeral, a Roman numeral, or the text "Fwy" + |  
+| Comments | string | Notes | notations on known reasons for data anomalies (optional?) # |  
+
 - Notes:
   - ^ Each of the records in both auto & transit files is associated with a peak period (AM or PM).  In some cases, an entire worksheet is devoted to results for one of the two peaks.  In some (but not all) of the worksheets that contain data for both peaks, the peak indicator is concatenated to the CMP ID and stored in a field named simply "ID."  Although this ID is potentially a unique identifier, the time period is more logically associated with the record of measured travel speed than as an attribute of the roadway itself.  
   - \* These attributes may sometimes change over time as roadways are re-named and/or re-constructed.  We will need a mechanism to identify the year(s) for which a particular segment definition is valid.  
   - \+ The numerical Class assigned to each arterial segment is determined based on guidelines in the Highway Capacity Manual (HCM).  LOS calculations are performed using *both* the 1985 and 2000 versions of the HCM, and both sets of calculations should be stored in the Data Warehouse.  The results for 1985 HCM and 2000 HCM are often reported on separate worksheets, in which case the source for the Class category may be implied by the context of the worksheet, rather than being explicitly labeled in the column header.
+  - \# 'Comments' might logically be associated with CMP segments (above) or speed records (see below) or both.  Will consider potential needs/uses for this field during Task 2.  
 - The files for auto and transit speeds will have some or all of the attributes above listed in the leftmost columns of each worksheet.  In some cases, three of the attributes above are displayed using the compound format "ROUTE: FROM to TO" in a single column.  Regardless of the column layout, there should be a 1:1 association between the CMP segment and the individual records of speed and LOS rating described below.
 - There are currently 245 defined CMP segments.  Over time, new segments are added to monitoring activities, so some historical files may have fewer records.  It is our understanding that CMP ID numbers are never re-used.
 
@@ -89,8 +93,7 @@
   - The source of each speed record for 2009 and 2011, i.e., INRIX vs. Floating Car (all entries prior to 2009 are floating car only).
   - Sample size for historical records.
   - Travel time can be calculated from other available fields, but we will need to confirm the timing of any changes in segment length.
-  - Comment field, used to flag unusual results or causes of data anomalies.
-    - *FOLLOW-UP: I could not find values of Standard Deviation within any of the auto speeds files in the **LOS Monitoring 2015** folder.  Is this calculated for transit only?*
+  - Comment field, used to flag unusual results or causes of data anomalies.  
 
 ### Transit speeds file #1: O:\CMP\LOS Monitoring 2015\Task 13 Transit Speed Monitoring\2015_Transit_LOS_Results.xlsx
 - How large is one set of the data?
@@ -154,11 +157,9 @@
 | Travel Time | float | calculated value, in minutes |
 | LOS Rating | char | letter-grade, according to HCM definition noted in next field |
 | LOS Method | string | indicate whether LOS value comes from 1985 HCM, 2000 HCM, or Freeway table |
-| Comments | string | notations on known reasons for data anomalies (confirm?) |  
+| Comments | string | notations on known reasons for data anomalies (optional?) # |  
 
-- *FOLLOW-UPs:*
-  - *Are StdDev values available for auto speed calculations?*
-  - *Should 'Comments' be associated with CMP segments or speed records?*
+  - \# 'Comments' might logically be associated with CMP segments or speed records or both.  Will consider potential needs/uses for this field during Task 2.  
 
 ## Updates & Upkeep
 - How often is new data delivered & available?
