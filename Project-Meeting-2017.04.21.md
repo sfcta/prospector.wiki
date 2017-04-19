@@ -1,6 +1,5 @@
 ## What got done this week
 - Last week was slow due to Billy & Diana vacations.
-- Task 1 is essentially complete; please review memo and let me & Diana know if you need anything further documentation.
 - Fast-trips: "Dora" path explorer tool is a barebones visualizer of each person's path options:
   - See it in action at http://sfcta-warehouse.surge.sh
   - It uses data from the `path_mappoints.csv` file, which I imported into the PostGIS database using a very small script
@@ -21,3 +20,4 @@
 ## Meeting minutes
 
 ## Follow-ups 
+- Task 1 is essentially complete; please review memo and let me & Diana know if you need anything further documentation.
