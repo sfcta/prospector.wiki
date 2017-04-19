@@ -2,7 +2,7 @@ The main deliverable for Task 3 is a memo documenting data acquisition and maint
 
 | Status | Sub-task | Due | Who |
 | --- | --- | --- | --- | 
-:large_blue_diamond: | Strategize managing multiple Fast-Trips runs: standalone outputs vs official versions | Apr 30| BC,JC,BS |
+:large_blue_diamond: | Strategize managing multiple Fast-Trips runs: standalone outputs vs official versions | Apr&nbsp;30| BC,JC,BS |
 :large_blue_diamond: | Understand business requirements and procedures for acquiring biannual CMP data | May 5 | BC,DD |
 :white_circle: | Think about Count Dracula and how traffic counts may fit into this database in the future | May 19 | BC,DD |
 :white_circle: | Develop scripts for importing CMP and Fast-Trips into database | May 19 | BC |
