@@ -21,4 +21,4 @@
 ## Meeting minutes
 
 ## Follow-ups 
-- Task 1 is essentially complete; please review memo and let me & Diana know if you need anything further documentation.
+- Task 1 is essentially complete; please review memo and let me & Diana know if you need any further documentation.
