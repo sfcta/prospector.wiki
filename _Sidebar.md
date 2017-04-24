@@ -13,6 +13,7 @@
 - [[Planning for New Datasets]]
 
 #### [[Task 2: Design Warehouse]]
+- [[CMP Data Schema]]
 - [[Software and Tools]]
 - [[Findings from Other Agencies]]
 - [[Implementation Alternatives]]
