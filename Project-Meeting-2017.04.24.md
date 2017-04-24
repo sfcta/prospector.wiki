@@ -9,7 +9,6 @@
   - [[CMP Data Schema]]
 
 ## On Deck
-- Evaluating how initial CMP data structure works in PostGIS
 - Writing data import scripts for CMP and Fast-trips
 - Think about refactoring Dora to work with .csv file directly instead of depending on a database
 - Starting to explore the "CKAN" data warehouse software product, as a front-end for accessing CMP data
