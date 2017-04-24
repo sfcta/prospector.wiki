@@ -22,5 +22,6 @@ These tasks will be flexible, based on findings from Task 1, our continuing conv
 * [[Software and Tools]] - describes some candidate software tools
 * [[Implementation Alternatives]] - Comparing the big names in data warehousing
 * [[Server Architecture]] - The nuts and bolts of the warehouse server components: virtual machines, software buildout, etc
+* [[CMP Data Schema]]
 
 
