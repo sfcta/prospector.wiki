@@ -12,6 +12,7 @@
 - Writing data import scripts for CMP and Fast-trips
 - Think about refactoring Dora to work with .csv file directly instead of depending on a database
 - Starting to explore the "CKAN" data warehouse software product, as a front-end for accessing CMP data
+- Need to harden server setup
 
 ## Issues
 - Should the Fast-Trips data be a standalone tool? See [Issue #1](https://github.com/sfcta/warehouse/issues/1)
