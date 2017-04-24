@@ -6,7 +6,7 @@
   - And then it calls the GeoServer API to fetch the relevant data rows
   - UI is based on Node/Javascript + Vue. Just a few hundred lines of code so far
 - CMP: Took a first stab at a dataset table structure, available here for review:
-  - xxx
+  - [[CMP Data Schema]]
 
 ## On Deck
 - Starting to explore the "CKAN" data warehouse software product, as a front-end for accessing CMP data
