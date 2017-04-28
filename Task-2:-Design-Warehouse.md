@@ -4,14 +4,14 @@ These tasks will be flexible, based on findings from Task 1, our continuing conv
 
 | Status | Sub-task | Due | Who |
 | --- | --- | --- | --- | 
-:large_blue_diamond: | Identify candidate software tools (focusing on open source solutions when possible) | Mar 31 | BC |
-:large_blue_diamond: | Review practices at other agencies | Mar 31 | BC,DD,BS |
-:large_blue_diamond: | Evaluate the fit of CMP and DTA datasets with the candidate tools | Apr 7 | BC |
-:white_circle: | Evaluate the fit of long-term datasets with candidate tools | Apr 14 | BC |
-:white_circle: | Propose initial database structure: "Dimension" tables and "Fact" tables | Apr 21 | BC,DD,BS |
+:white_check_mark: | Identify candidate software tools (focusing on open source solutions when possible) | Mar 31 | BC |
+:white_check_mark: | Review practices at other agencies | Mar 31 | BC,DD,BS |
+:white_check_mark: | Evaluate the fit of CMP and DTA datasets with the candidate tools | Apr 7 | BC |
+:large_blue_diamond: | Evaluate the fit of long-term datasets with candidate tools | Apr 14 | BC |
+:large_blue_diamond: | Propose initial database structure: "Dimension" tables and "Fact" tables | Apr 21 | BC,DD,BS |
 :large_blue_diamond: | Build straw-man mockups of warehouse platform as necessary | Apr 21 | BC,DD,BS |
 :large_blue_diamond: | Server Architecture | Apr 21 | BC |
-:white_circle: | Explore, revise, iterate | Ongoing | BC,DD,BS |
+:large_blue_diamond: | Explore, revise, iterate | Ongoing | BC,DD,BS |
 :white_circle: | Summarize initial data warehouse design proposal | Apr 30 | BC,DD |
 
 :white_circle:to-do&nbsp; :large_blue_diamond:in-progress&nbsp; :white_check_mark:complete
