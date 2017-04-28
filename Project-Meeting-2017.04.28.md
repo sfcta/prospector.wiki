@@ -7,6 +7,7 @@ It was a super busy week this week! Lots got done, and lots more still to do.
 3. Jayne did some initial plots of auto speed over time -- we'll need some help figuring out the best way to visualize it
 4. CMP auto speed data imported into test database! Woot!
    - Until we get a visualizer up and running, you can install [pgAdmin 3](https://www.pgadmin.org/download/windows.php) on your desktop and connect to 172.30.1.217
+   - You can also check out the JSON API e.g. http://172.30.1.208/api/auto_speeds?cmp_id=eq.115
 5. CKAN "Data Warehouse" initial install, viewable at http://172.30.1.215 - but there is no data in it. CKAN is the platform used for making datasets **public**. It's very similar to http://data.sfgov.org or other sites based on Socrata, etc. 
    - Based on my experimentation, CKAN is *not appropriate* for our internal use. It isn't a great visualization or inspection platform; it is a "meta catalog" of datasets and you can preview them a little bit, and download them for use. Great for the public; not great for staff.
 6. Wrote production server install scripts -- go from a brand-new VM to a working database, API server, and CKAN front-end in just a couple steps. Code is on Github. This will help with disaster recovery after Billy is long gone. Also talked to Chien about data backup strategies.
