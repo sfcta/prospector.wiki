@@ -13,7 +13,7 @@ It was a super busy week this week! Lots got done, and lots more still to do.
 7. Spent a fair amount of time looking at **data dashboard** options. Web development is really fractured; there is no "one way" to do this.
    - Test using Bootstrap: http://sfcta-bootstrap.surge.sh
    - Still thinking about http://vizwit.io but I'll need to write a data-access plugin to connect it to PostGIS
-   - [Jekyll](https://jekyllrb.com/) static sites, [connected to Vue.js](https://github.com/BryanSchuetz/vue-jekyll) for interactivity, seem like a very promising direction
+   - [Jekyll](https://jekyllrb.com/) static sites, [connected to Vue.js](https://github.com/BryanSchuetz/vue-jekyll) for interactivity, seem like a very promising direction  (we used Jekyll at PSRC for sites like [this](https://billyc.github.io/trends/) and [this](http://psrc.github.io/).
    - You can always buy http://carto.com and connect it to our database
 7. Thought a lot about how to make Dora path-exploration tool more generic; able to run without a database backend; on any computer. This is a hard problem. Web browsers are restricted from accessing local or network files, by design. Current thinking:
    - Write a simple upload-fast-trips output script, which writes data to either the database or to an Amazon S3 bucket/etcetera. Then you have a URL to the data! Point the tool to that endpoint.
