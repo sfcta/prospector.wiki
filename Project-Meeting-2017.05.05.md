@@ -1,11 +1,11 @@
 ## What got done this week
 1. Chien provisioned the "Prospector" VM machines on the local network.
 2. Big focus on the CMP Auto visualization this week: http://sfcta-cmp.surge.sh shows latest version with:
-  - AM/PM selector
-  - Link colors by LOS A-F
-  - Two-way directionality "offsets" on links
-  - Year slider which chooses the colorset for the map
-  - "Light" theme not as complete but available at http://sfcta-bootstrap.surge.sh/pages/cmp.html
+   - AM/PM selector
+   - Link colors by LOS A-F
+   - Two-way directionality "offsets" on links
+   - Year slider which chooses the colorset for the map
+   - "Light" theme not as complete but available at http://sfcta-bootstrap.surge.sh/pages/cmp.html
 3. Jayne did some additional work on getting some missing data into the CMP dataset (ongoing)
   
 ## On Deck
