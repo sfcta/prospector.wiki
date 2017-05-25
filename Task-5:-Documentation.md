@@ -1,1 +1,31 @@
-to be added
+The SFCTA data warehouse "Prospector" is composed of several components. The back-end systems include Linux virtual machines running geospatial database software, and front-end web pages which access that data using Javascript, JSON, and HTML. The various pieces are described below.
+
+Things You'll Definitely Need to Know
+=====================================
+- [Javascript](http://javascript.info): the lingua franca of the web.
+- [SQL](https://www.postgresql.org/) - specifically, PostgreSQL
+
+Overall Architecture
+====================
+SFCTA wanted a system built as much as possible on open-source tools, and so I've cobbled together these components based on my previous experiences as well as our research here this spring. 
+
+The world of website development is very fractured. There are hundreds of ways to do one thing. I've tried to pick some decent best-in-class options but the answers are pretty subjective. When confronted with choices, I tried to balance the most popular choice, the cleanest implementation, and the easiest to deploy for non-experts like us. I hope this has left SFCTA with a platform that is maintainable in the long term.
+
+Back-End Systems
+================
+
+- Prospector-db: a linux server virtual machine running PostgreSQL database with PostGIS geospatial extensions. It's a VM running in our server room.
+- Prospector-api: a linux server virtual machine running (1) an NGINX webserver/reverse-proxy, (2) the postgREST API server, which exposes database tables using standard HTTP and web protocols, and (3) the GeoServer map tile server, currently unused but there in case we need it. 
+
+Front-End Development
+=====================
+Each product is essentially a 'static' website, which means it is just raw HTML and javascript that can be deployed just about anywhere. The code calls the postgREST API when it needs to fetch data from the database.
+
+- Web pages are written in modern "ES2015" javascript, which is transpiled using NPM and Webpack to work on older browsers.
+- UI interactivity built using Vuejs.org
+- Lots and lots of helper components are used to build the site, each being a solid implementation of a particular thing that we need. This makes for a long list of things to learn, but that's better than writing any of this stuff from scratch ourselves:
+   - Bootstrap for basic layout and mobile support
+   - Semantic UI widget elements, for a nice modern look
+   - Leaflet + MapBox for mapping
+   - Morris.js for charts
+
