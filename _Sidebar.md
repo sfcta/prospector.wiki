@@ -26,4 +26,5 @@
 #### [[Task 5: Documentation]]
 - [[Setting up your development environment]]
 - [[Building Prospector locally]]
+- [[Pushing your changes onto the Internet]]
 
