@@ -25,3 +25,5 @@
 
 #### [[Task 5: Documentation]]
 - [[Setting up your development environment]]
+- [[Building Prospector locally]]
+
