@@ -2,20 +2,20 @@ To edit the Prospector website, you will need some software installed and set up
 
 # Step 1) Set up Jekyll: the static website generator
 
-Jekyll is a pain to set up on Windows 7. It's much easier on Windows 10, alas. Anyway I found this guide https://labs.sverrirs.com/jekyll/ which I've cribbed below:
+[Jekyll](https://jekyllrb.com/) is the static website generator which powers GitHub Pages and lots of other blogs and static sites. It is a pain to set up on Windows 7. It's much easier on Windows 10, alas. Anyway I found this guide https://labs.sverrirs.com/jekyll/ which I've cribbed below:
 
   1. Install [Ruby 2.2.6 32bit version](https://dl.bintray.com/oneclick/rubyinstaller/rubyinstaller-2.2.6.exe)
   2. Install [Ruby Dev Kit](https://dl.bintray.com/oneclick/rubyinstaller/DevKit-mingw64-32-4.7.2-20130224-1151-sfx.exe)
   3. Run Ruby Installer, and be sure to select *Add Ruby to PATH* in the installer
   4. Extract RubyDevKit into `C:\RubyDevKit`
   5. Open command terminal, and do the following:
-     ```bash
+     ```
      cd C:\RubyDevKit
      ruby dk.rb init
      ruby dk.rb install
      ```
   6. Install jekyll and its dependencies:
-     ```bash
+     ```
      gem install jekyll bundler wdm
      gem install listen -v 3.1.5
      ```
@@ -23,9 +23,20 @@ Condragulations, you have jekyll!
 
 # Step 2) Set up Node.js and NPM: the javascript platform
 
+[Node](https://nodejs.org/en/) features `npm`, the "node package manager" which is used for installing and managing all of the myriad javascript tools and libraries that are needed to build a modern fancy website.
+
+  1. Install [Node](https://nodejs.org/en/)
+  2. Install some required tools into the global npm path: [webpack](https://webpack.js.org/), which is a javascript preprocessor, vue-cli, which helps set up new [Vue](https://vuejs.org/) projects, and [surge](http://surge.sh/), a free webhosting site.
+     ```
+     npm install --global webpack vue-cli surge 
+     ```
+
 # Step 3) You will want a good text editor
 
-The is the topic of many flamewars. I really like Sublime Text 3 and Notepad++ but please use whatever you want
+The is the topic of many flamewars. I really like [Sublime Text 3] and [Notepad++] but please use whatever you want. But whatever you choose, find its settings panel and: 
+  - Enable "Replace tabs with spaces"
+  - Set default tab with to **2**
+  - Enable "Trim trailing spaces on save"
 
 # Step 4) You will need Git
 
