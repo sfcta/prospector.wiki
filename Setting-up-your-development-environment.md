@@ -45,8 +45,8 @@ The is the topic of many flamewars. I really like [Sublime Text 3](https://www.s
 - If you don't already have Git installed, get it from from https://www.git-scm.com
 - There are several settings which make Git work better; open a command prompt and type in the following commands:
    ```
-   git config pull.rebase true
-   git config push.default simple
+   git config --global pull.rebase true
+   git config --global push.default simple
    git config --global user.name [Your Name]
    git config --global user.email [Your Email]
 
