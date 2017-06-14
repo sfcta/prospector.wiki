@@ -49,6 +49,7 @@ The is the topic of many flamewars. I really like [Sublime Text 3](https://www.s
    git config --global push.default simple
    git config --global user.name [Your Name]
    git config --global user.email [Your Email]
+   ```
 
 *Condragulations, you have Git!*
 
