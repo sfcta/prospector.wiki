@@ -33,7 +33,7 @@ To edit the Prospector website, you will need some software installed and set up
 
 ## Step 3) You will want a good text editor
 
-The is the topic of many flamewars. I really like [Sublime Text 3] and [Notepad++] but please use whatever you want. But whatever you choose, find its settings panel and: 
+The is the topic of many flamewars. I really like [Sublime Text 3](https://www.sublimetext.com/3) and [Notepad++](https://notepad-plus-plus.org/) but please use whatever you want. But whatever you choose, find its settings panel and: 
   - Enable "Replace tabs with spaces"
   - Set default tab with to **2**
   - Enable "Trim trailing spaces on save"
