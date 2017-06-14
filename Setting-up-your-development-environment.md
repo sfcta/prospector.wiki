@@ -1,6 +1,6 @@
 To edit the Prospector website, you will need some software installed and set up on your local machine. This walkthrough should get you there: please edit if you find omissions or mistakes!
 
-# Step 1) Set up Jekyll: the static website generator
+## Step 1) Set up Jekyll: the static website generator
 
 [Jekyll](https://jekyllrb.com/) is the static website generator which powers GitHub Pages and lots of other blogs and static sites. It is a pain to set up on Windows 7. It's much easier on Windows 10, alas. Anyway I found this guide https://labs.sverrirs.com/jekyll/ which I've cribbed below:
 
@@ -17,11 +17,10 @@ To edit the Prospector website, you will need some software installed and set up
   6. Install jekyll and its dependencies:
      ```
      gem install jekyll bundler wdm
-     gem install listen -v 3.1.5
      ```
-Condragulations, you have jekyll!
+*Condragulations, you have jekyll!*
 
-# Step 2) Set up Node.js and NPM: the javascript platform
+## Step 2) Set up Node.js and NPM: the javascript platform
 
 [Node](https://nodejs.org/en/) features `npm`, the "node package manager" which is used for installing and managing all of the myriad javascript tools and libraries that are needed to build a modern fancy website.
 
@@ -30,22 +29,27 @@ Condragulations, you have jekyll!
      ```
      npm install --global webpack vue-cli surge 
      ```
+*Condragulations, you have set up Node!*
 
-# Step 3) You will want a good text editor
+## Step 3) You will want a good text editor
 
 The is the topic of many flamewars. I really like [Sublime Text 3] and [Notepad++] but please use whatever you want. But whatever you choose, find its settings panel and: 
   - Enable "Replace tabs with spaces"
   - Set default tab with to **2**
   - Enable "Trim trailing spaces on save"
 
-# Step 4) You will need Git
+*Condragulations, you have a decent text editor!*
+
+## Step 4) You will need Git
 
 - If you don't already have Git installed, get it from from https://www.git-scm.com
 - There are several settings which make Git work better; open a command prompt and type in the following commands:
+   ```
+   git config pull.rebase true
+   git config push.default simple
+   git config --global user.name [Your Name]
+   git config --global user.email [Your Email]
 
-```bash
-git config pull.rebase true
-git config push.default simple
-git config --global user.name [Your Name]
-git config --global user.email [Your Email]
+*Condragulations, you have Git!*
 
+Your development environment is now set up! You can now advance to [[Building Prospector locally]].
