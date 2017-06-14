@@ -16,7 +16,8 @@ To edit the Prospector website, you will need some software installed and set up
      ```
   6. Install jekyll and its dependencies:
      ```
-     gem install jekyll bundler wdm
+     gem update --system
+     gem install bundler wdm jekyll jekyll-gist
      ```
 *Condragulations, you have jekyll!*
 
