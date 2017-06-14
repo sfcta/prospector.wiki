@@ -1,5 +1,10 @@
 The SFCTA data warehouse "Prospector" is composed of several components. The back-end systems include Linux virtual machines running geospatial database software, and front-end web pages which access that data using Javascript, JSON, and HTML. The various pieces are described below.
 
+- [[Setting up your development environment]]
+- [[Building Prospector locally]]
+- [[Pushing your changes onto the Internet]]
+
+
 Things You'll Definitely Need to Know
 =====================================
 - [Javascript](http://javascript.info): the lingua franca of the web.
