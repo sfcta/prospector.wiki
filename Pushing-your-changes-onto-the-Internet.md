@@ -28,9 +28,9 @@ Now, anyone can browse to that URL and see your creation.
 ## 2) Pushing to Github Pages
 ...is a bit more complicated.
  - Use git to create a branch named `gh-pages`. Use a regular `git push` command to push your site! Any files you push will be available at `http://sfcta.github.io/[reponame]`
- - You probably just want to push the build/ folder to the gh-pages branch. That's kinda hard to do. Here is the basic flow:
-    - In the main branch, make sure that your project's `.gitignore` file includes the `build` subfolder.
-    - Inside the build folder, run 
+ - You probably just want to push the _site/ folder to the gh-pages branch. That's kinda tricky. Here is the basic flow:
+    - In the main branch, make sure that your project's `.gitignore` file includes the `_site` subfolder.
+    - Inside the _site folder, run 
       ```
       git init 
       git checkout -b gh-pages
