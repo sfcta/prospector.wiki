@@ -16,8 +16,8 @@ There are about six million other web hosting options out there. Use whatever yo
 
 ## 1) Pushing site to surge 
 So easy, it hurts:
-```bash
-cd build
+```
+cd _site
 surge
 ```
 - Surge will create a new site for you called `random-words.surge.sh` -- or choose your own words like `billy-prospector.surge.sh` as long as it hasn't been taken yet.
