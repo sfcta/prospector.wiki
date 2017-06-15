@@ -28,8 +28,8 @@ After you've run the javascript through webpack, you can build the site. Jekyll 
 
 Depending on what you want to do, you want to choose one of these commands:
 ```bash
-jekyll build                # Build the site, and save them in the build/ subfolder
-jekyll serve                # Build and serve at http://localhost:4000 for testing
+jekyll build                # Build the site: files go into _site/ subfolder
+jekyll serve                # Build into _site and serve at http://localhost:4000
 jekyll serve --incremental  # Build using incremental (faster) -- sometimes janky
 ```
 Usually I want the third command. Try it! You should now be able to browse to http://localhost:4000 and see the site!
