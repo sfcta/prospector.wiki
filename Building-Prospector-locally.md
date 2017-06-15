@@ -26,9 +26,12 @@ jekyll build                # Build the site: files go into _site/ subfolder
 jekyll serve                # Build into _site and serve at http://localhost:4000
 jekyll serve --incremental  # Build using incremental (faster) -- sometimes janky
 ```
-Usually I want the third command. WHen it's running, you can browse to http://localhost:4000 to see the site and test your local changes. While jekyll is running, you can edit any files in your editor and it will recompile things automatically.
+Usually I want the third command. 
+
+Once the jekyll server is running, you can browse to http://localhost:4000 to see the site and test your local changes. If you edit any source files, jekyll will rebuild things automatically.
 
 ## 2) Compile javascript
+
 Except for javascript! Any time you change the javascript code, you need to run it through `webpack` so it gets converted into a form that is cross-browser compatible. It's just one command:
 ```
 webpack
