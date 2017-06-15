@@ -8,7 +8,7 @@ You may want to make your own personal fork of the warehoseTo set up a new folde
 ```bash
 # Clone the repo  - or use your own personal fork, i.e. git@github.com:billyc/my-fork.git
 git clone git@github.com:sfcta/warehouse.git
-cd warehouse
+cd warehouse\prospector
 
 # Set up jekyll dependencies
 bundle install  
