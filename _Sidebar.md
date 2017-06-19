@@ -27,4 +27,5 @@
 - [[Setting up your development environment]]
 - [[Building Prospector locally]]
 - [[Pushing your changes onto the Internet]]
+- [[Glossary]]
 
