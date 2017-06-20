@@ -4,7 +4,8 @@ As of now, this is an *internal site* so we don't have to worry about hosting. W
 
 ## Pushing to the internal agency web server
 
-- Test all changes on your local machine before pushing. 
+- To push we use a tool called `scp' ("secure copy") which is part of the SSH suite of tools. SSH and scp are installed along with Git for Windows, or should already be on your Mac.
+- Test all changes on your local machine before pushing!
 - Did you test on Internet Explorer, Chrome, and Firefox? What about Safari?
 
 When you're satisfied it's ready to go live:
@@ -15,12 +16,11 @@ scp -r * sfcta@dwdev:
 ```
 
 That's it! Some notes:
-- Don't forget that colon at the end of the `scp` line!
-- `scp` is part of SSH (installed with Git for Windows)
+- Don't forget that colon at the end of the `scp` line! It tells scp that you are copying 
 - `scp` will ask for the general TA-staff password
 - If you screwed something up, well... revert your changes using git, rebuild everything, and run `scp` again
 
-**Condragulations, you should now be able to see your changes at http://dwdev!
+*Condragulations, you should now be able to see your changes at http://dwdev!*
 
 ## Extra Credit: What if I want to publish on the Internet?
 
