@@ -45,4 +45,4 @@ Once the jekyll server is running, you can browse to http://localhost:4000 to se
 
 *Condragulations, you have built Prospector locally!*
 
-You can now move on to [[Pushing your changes]]
+You can now move on to [[Publishing your changes]]
