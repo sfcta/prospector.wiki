@@ -15,6 +15,7 @@ scp -r * sfcta@dwdev:
 ```
 
 That's it! Some notes:
+- Don't forget that colon at the end of the `scp` line!
 - `scp` is part of SSH (installed with Git for Windows)
 - `scp` will ask for the general TA-staff password
 - If you screwed something up, well... revert your changes using git, rebuild everything, and run `scp` again
