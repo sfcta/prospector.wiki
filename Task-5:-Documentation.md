@@ -18,9 +18,13 @@ The world of website development is very fractured. There are hundreds of ways t
 
 Back-End Systems
 ================
+All three of the following systems are "virtual" linux server machiness (VMs), running in the SFCTA server room. Chien has all the passwords and backups.
 
-- Prospector-db: a linux server virtual machine running PostgreSQL database with PostGIS geospatial extensions. It's a VM running in our server room.
-- Prospector-api: a linux server virtual machine running (1) an NGINX webserver/reverse-proxy, (2) the postgREST API server, which exposes database tables using standard HTTP and web protocols, and (3) the GeoServer map tile server, currently unused but there in case we need it. 
+|Virtual Machine Name|Purpose|
+|-------|-------|
+|`prospector`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|The VM running the NGINX web server. This is the data portal website itself.|
+|`prospector-db`|The VM running the PostgreSQL database, with PostGIS geospatial extensions.|
+|`prospector-api`|The VM running (1) an NGINX webserver/reverse-proxy, (2) the PostgREST API server, which exposes database tables using standard HTTP and web protocols, and (3) the GeoServer map tile server, currently unused but it's there in case we need it. |
 
 Front-End Development
 =====================
