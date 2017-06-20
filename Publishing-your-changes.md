@@ -1,6 +1,6 @@
 If you want someone other than yourself to be able to see your hard work, you'll need to host it somewhere. Obvious caveat: once something is out on the Internet, anyone with the link will be able to see it. Sometimes just having an obscure url is enough to keep something out of the public eye, but links have a way of leaking.
 
-As of now, this is an *internal site* so we don't have to worry about hosting. We have an internal VM which hosts the official site; it is currently at http://dwdev/  but it will soon move to http://prospector.
+As of now, this is an *internal site* so we don't have to worry about hosting. We have an internal VM which hosts the official site at http://prospector.
 
 ## Pushing to the internal agency web server
 
@@ -12,7 +12,7 @@ When you're satisfied it's ready to go live:
 
 ```bash
 cd build
-scp -r * sfcta@dwdev:   
+scp -r * sfcta@prospector:
 ```
 
 That's it! Some notes:
@@ -20,7 +20,7 @@ That's it! Some notes:
 - `scp` will ask for the general TA-staff password
 - If you screwed something up, well... revert your changes using git, rebuild everything, and run `scp` again
 
-*Condragulations, you should now be able to see your changes at http://dwdev!*
+*Condragulations, you should now be able to see your changes at http://prospector!*
 
 ## Extra Credit: What if I want to publish on the Internet?
 
