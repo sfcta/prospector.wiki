@@ -32,7 +32,20 @@ To edit the Prospector website, you will need some software installed and set up
      ```
 *Condragulations, you have set up Node!*
 
-## Step 3) You will want a good text editor
+## Step 3) You will need Git
+
+- If you don't already have Git installed, get it from from https://www.git-scm.com
+- There are several settings which make Git work better; open a command prompt and type in the following commands:
+   ```
+   git config --global pull.rebase true
+   git config --global push.default simple
+   git config --global user.name "Your Name"
+   git config --global user.email your@email.address
+   ```
+
+*Condragulations, you have Git!*
+
+## Step 4) You will want a good text editor
 
 The is the topic of many flamewars. I really like [Sublime Text 3](https://www.sublimetext.com/3) and [Notepad++](https://notepad-plus-plus.org/) but please use whatever you want. But whatever you choose, find its settings panel and: 
   - Enable "Replace tabs with spaces"
@@ -40,18 +53,5 @@ The is the topic of many flamewars. I really like [Sublime Text 3](https://www.s
   - Enable "Trim trailing spaces on save"
 
 *Condragulations, you have a decent text editor!*
-
-## Step 4) You will need Git
-
-- If you don't already have Git installed, get it from from https://www.git-scm.com
-- There are several settings which make Git work better; open a command prompt and type in the following commands:
-   ```
-   git config --global pull.rebase true
-   git config --global push.default simple
-   git config --global user.name [Your Name]
-   git config --global user.email [Your Email]
-   ```
-
-*Condragulations, you have Git!*
 
 Your development environment is now set up! You can now advance to [[Building Prospector locally]].
