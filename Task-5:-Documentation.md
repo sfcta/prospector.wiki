@@ -2,7 +2,7 @@ The SFCTA data warehouse "Prospector" is composed of several components. The bac
 
 - [[Setting up your development environment]]
 - [[Building Prospector locally]]
-- [[Pushing your changes onto the Internet]]
+- [[Publishing your changes]]
 
 
 Things You'll Definitely Need to Know
