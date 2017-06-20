@@ -4,8 +4,22 @@ As of now, this is an *internal site* so we don't have to worry about hosting. W
 
 ## Pushing to the internal agency web server
 
+- Test all changes on your local machine before pushing. 
+- Did you test on Internet Explorer, Chrome, and Firefox? What about Safari?
 
+When you're satisfied it's ready to go live:
 
+```bash
+cd build
+scp -r * sfcta@dwdev:   
+```
+
+That's it! Some notes:
+- `scp` is part of SSH (installed with Git for Windows)
+- `scp` will ask for the general TA-staff password
+- If you screwed something up, well... revert your changes using git, rebuild everything, and run `scp` again
+
+**Condragulations, you should now be able to see your changes at http://dwdev!
 
 ## Extra Credit: What if I want to publish on the Internet?
 
