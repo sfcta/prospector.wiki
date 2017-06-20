@@ -1,15 +1,18 @@
-This is a little confusing. There are two parts to building the Prospector front-end. We use `jekyll` to build the *layout & structure of the website itself*, and we use `webpack` to *compile the javascript* on the individual pages and components. 
+Now for the fun part! It's time to download the latest code for Prospector, get it running locally on your own computer, and maybe make some changes and see what happens.
 
-Depending on what you're trying to accomplish, you may only need to do one or the other of those two steps. This page describes both.
+## Step 1) Clone the latest code and install all dependencies
 
-## Step 0) Clone the latest code and install all dependencies
+Use git to clone the most recent version of the website into a folder on your PC:
 
-You may want to make your own personal fork of the warehoseTo set up a new folder with the latest code, run the following commands:
 ```bash
 # Clone the repo  - or use your own personal fork, i.e. git@github.com:billyc/my-fork.git
 git clone git@github.com:sfcta/warehouse.git
 cd warehouse\prospector
+```
 
+Then install all the jekyll and webpack dependencies needed to build prospector:
+
+```bash
 # Set up jekyll dependencies
 bundle install  
 
@@ -17,26 +20,29 @@ bundle install
 npm install
 ```
 
-## 1) Build the website layout using jekyll
-Jekyll is a "static site processor", which means it takes the markdown, template, and layout files in the working directory, and converts them into a full HTML website in the `_site/` subfolder. The output is called a static site because it doesn't require any running processes other than the webserver itself: it's just a big pile of html, css, and javascript files. 
+## Step 2) Build the website files
 
-Depending on what you want to do, you want to choose one of these commands:
-```bash
-jekyll build                # Build the site: files go into _site/ subfolder
-jekyll serve                # Build into _site and serve at http://localhost:4000
-jekyll serve --incremental  # Build using incremental (faster) -- sometimes janky
-```
-Usually I want the third command. 
+There are two systems which work together to build the Prospector web site. `Jekyll` builds the layout & structure of the website, while `webpack` compiles the javascript code and support libraries into a form that all browsers can read. The good news is, once everything is set up properly, both systems will update things for you automatically and just dump the built site into the `build` subfolder.
+
+Some useful commands:
+
+- `webpack` compiles the javascript files listed in the file `package.json` and output into the `bundles` folder.
+- `webpack --watch` compiles the javascript and will keep running, watching for changes in the source .js files. If any of them change, it will regenerate the bundles. `CTRL-C` will quit the program.
+- `jekyll build` generates the output website from the files in the `src/` folder and writes everything to the `build/` folder. It will also convert any .md (markdown) files into HTML.
+- `jekyll build --incremental` will only build files that have changed.
+- `jekyll serve` will build the site, and start a simple webserver on http://localhost:4000. Just like webpack, it senses any changed files and will rebuild the site on demand. `CTRL-C` to quit the server.
+- `jekyll serve --incremental` will build just the needed files, and run the local webserver,
+
+## Step 3) Build, serve files locally, and update automatically
+
+Okay so actually you didn't need to do anything at all in step 2, but I wanted you to know what some of the underlying commands were. In typical usage, all you actually need to do is:
+
+`npm run prospector` 
+
+Node will run `webpack --watch`, `jekyll serve --incremental`, and keep both processes running and watching for any changes and recompile the site as necessary. Try it!
 
 Once the jekyll server is running, you can browse to http://localhost:4000 to see the site and test your local changes. If you edit any source files, jekyll will rebuild things automatically.
 
-## 2) Compile javascript
-
-Except for javascript! Any time you change the javascript code, you need to run it through `webpack` so it gets converted into a form that is cross-browser compatible. It's just one command:
-```
-webpack
-```
-
 *Condragulations, you have built Prospector locally!*
 
-You can now move on to [[Pushing your changes onto the Internet]]
+You can now move on to [[Pushing your changes]]
