@@ -26,7 +26,7 @@ To edit the Prospector website, you will need some software installed and set up
 [Node](https://nodejs.org/en/) features `npm`, the "node package manager" which is used for installing and managing all of the myriad javascript tools and libraries that are needed to build a modern fancy website.
 
   1. Install [Node](https://nodejs.org/en/)  -- the version "recommended for most users" is fine.
-  2. Install some required tools into the global npm path:
+  2. Install some required tools into the global npm path. From a command window:
      ```
      npm install --global webpack vue-cli surge 
      ```
@@ -38,7 +38,7 @@ To edit the Prospector website, you will need some software installed and set up
 
 - If you don't already have Git installed, get it from from https://www.git-scm.com
    - I think choosing all the default options in the installer should be fine
-- There are several settings which make Git work better; open a command prompt and type in the following commands:
+- There are several settings which make Git work better. After installation is finished, open a command prompt and type in the following commands:
    ```
    git config --global pull.rebase true
    git config --global push.default simple
