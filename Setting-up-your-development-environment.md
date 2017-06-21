@@ -52,7 +52,7 @@ To edit the Prospector website, you will need some software installed and set up
 
 The is the topic of many flamewars. I really like [Sublime Text 3](https://www.sublimetext.com/3) and [Notepad++](https://notepad-plus-plus.org/) but please use whatever you want. But whatever you choose, find its settings panel and: 
   - Enable "Replace tabs with spaces"
-  - Set default tab with to **2**
+  - Set "Default tab width" to **2**
   - Enable "Trim trailing spaces on save"
 
 *Condragulations, you have a decent text editor!*
