@@ -25,11 +25,13 @@ To edit the Prospector website, you will need some software installed and set up
 
 [Node](https://nodejs.org/en/) features `npm`, the "node package manager" which is used for installing and managing all of the myriad javascript tools and libraries that are needed to build a modern fancy website.
 
-  1. Install [Node](https://nodejs.org/en/)
-  2. Install some required tools into the global npm path: [webpack](https://webpack.js.org/), which is a javascript preprocessor, vue-cli, which helps set up new [Vue](https://vuejs.org/) projects, and [surge](http://surge.sh/), a free webhosting site.
+  1. Install [Node](https://nodejs.org/en/)  -- the version "recommended for most users" is fine.
+  2. Install some required tools into the global npm path:
      ```
      npm install --global webpack vue-cli surge 
      ```
+     This installs [webpack](https://webpack.js.org/), which is a javascript preprocessor, vue-cli, which helps set up new [Vue](https://vuejs.org/) projects, and [surge](http://surge.sh/), tools for free webhosting.
+
 *Condragulations, you have set up Node!*
 
 ## Step 3) You will need Git
