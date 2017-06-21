@@ -55,6 +55,8 @@ The is the topic of many flamewars. I really like [Sublime Text 3](https://www.s
   - Set "Default tab width" to **2**
   - Enable "Trim trailing spaces on save"
 
+On Notepad++ the first two options are oddly under `Settings / Preferences / Language`.
+
 *Condragulations, you have a decent text editor!*
 
 Your development environment is now set up! You can now advance to [[Building Prospector locally]].
