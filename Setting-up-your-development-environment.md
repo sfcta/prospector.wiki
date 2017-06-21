@@ -37,6 +37,7 @@ To edit the Prospector website, you will need some software installed and set up
 ## Step 3) You will need Git
 
 - If you don't already have Git installed, get it from from https://www.git-scm.com
+   - I think choosing all the default options in the installer should be fine
 - There are several settings which make Git work better; open a command prompt and type in the following commands:
    ```
    git config --global pull.rebase true
