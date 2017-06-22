@@ -6,7 +6,7 @@ Use git to clone the most recent version of the website into a folder on your PC
 
 ```bash
 # Clone the repo  - or use your own personal fork, i.e. git@github.com:billyc/my-fork.git
-git clone git@github.com:sfcta/warehouse.git
+git clone https://github.com/sfcta/warehouse.git
 cd warehouse\prospector
 ```
 
