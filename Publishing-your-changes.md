@@ -16,9 +16,13 @@ scp -r * sfcta@prospector:
 ```
 
 That's it! Some notes:
-- Don't forget that colon at the end of the `scp` line! It tells scp that you are copying 
+- Don't forget that colon at the end of the `scp` line! It tells scp that you are copying to a named remote server (prospector) and not to a file on your local computer. 
 - `scp` will ask for the general TA-staff password
 - If you screwed something up, well... revert your changes using git, rebuild everything, and run `scp` again
+- You can also `ssh sfcta@prospector` (no colon this time) to log into the prospector machine and see the files directly, if you need to do that for some reason.
+- One reason you might want to do that is to delete extra files that are no longer necessary; `scp` doesn't delete old files, it only copies new ones.
+- And if you want a tool that deletes old files, you may want to do some google searches on `rsync`
+   - `rsync -avr --delete * sfcta@prospector:` might do what you want, but good luck getting rsync installed correctly on Windows.
 
 *Condragulations, you should now be able to see your changes at http://prospector!*
 
