@@ -37,7 +37,7 @@ I am a big fan of [surge.sh](https://surge.sh) because they make it crazy easy t
 #### Pushing site to surge 
 So easy, it hurts:
 ```
-cd _site
+cd build
 surge
 ```
 - Surge will create a new site for you called `random-words.surge.sh` -- or choose your own words like `billy-prospector.surge.sh` as long as it hasn't been taken yet.
@@ -52,8 +52,8 @@ SFCTA has an account with GitHub, and if you create a branch named 'gh-pages' in
 #### Pushing to Github Pages
 ...is a bit more complicated.
  - Use git to create a branch named `gh-pages`. Use a regular `git push` command to push your site! Any files you push will be available at `http://sfcta.github.io/[reponame]`
- - You probably just want to push the _site/ folder to the gh-pages branch. That's kinda tricky. Here is the basic flow:
-    - In the main branch, make sure that your project's `.gitignore` file includes the `_site` subfolder.
+ - You probably just want to push the build/ folder to the gh-pages branch. That's kinda tricky. Here is the basic flow:
+    - In the main branch, make sure that your project's `.gitignore` file includes the `build` subfolder.
     - Inside the _site folder, run 
       ```
       git init 
@@ -69,10 +69,4 @@ SFCTA has an account with GitHub, and if you create a branch named 'gh-pages' in
 Follow the instructions from your web host provider. For surge that is at https://surge.sh/help/adding-a-custom-domain
 
 *Condragulations, you are now a fully-enabled front-end website developer!*
-
-
-
-
-
-
 
