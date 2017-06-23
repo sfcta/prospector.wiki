@@ -22,13 +22,13 @@ npm install
 
 ## Step 3) Build, serve files locally, and update automatically
 
-Okay so actually you didn't need to do anything at all in step 2, but I wanted you to know what some of the underlying commands were. In typical usage, all you actually need to do is:
+In the npm config file  `package.json`, I set up a command script which does all the site building for us automatically. All you need to do is open a command window and run:
 
 `npm run prospector` 
 
-Node will run `webpack --watch`, `jekyll serve --incremental`, and keep both processes running and watching for any changes and recompile the site as necessary. Try it!
+Node will run `webpack --watch` and `bundle exec jekyll serve --incremental` concurrently, and keep both processes running and watching for any changes. It will recompile "incrementally" whenever you save a source file. 
 
-Once the jekyll server is running, you can browse to http://localhost:4000 to see the site and test your local changes. If you edit any source files, jekyll will rebuild things automatically.
+Once the jekyll server is running, you can browse to http://localhost:4000 to see the site and test your local changes. Try it!
 
 *Condragulations, you have built Prospector locally!*
 
@@ -40,9 +40,9 @@ Some useful commands:
 
 - `webpack` compiles the javascript files listed in the file `package.json` and output into the `bundles` folder.
 - `webpack --watch` compiles the javascript and will keep running, watching for changes in the source .js files. If any of them change, it will regenerate the bundles. `CTRL-C` will quit the program.
-- `jekyll build` generates the output website from the files in the `src/` folder and writes everything to the `build/` folder. It will also convert any .md (markdown) files into HTML.
-- `jekyll build --incremental` will only build files that have changed.
-- `jekyll serve` will build the site, and start a simple webserver on http://localhost:4000. Just like webpack, it senses any changed files and will rebuild the site on demand. `CTRL-C` to quit the server.
-- `jekyll serve --incremental` will build just the needed files, and run the local webserver,
+- `bundle exec jekyll build` generates the output website from the files in the `src/` folder and writes everything to the `build/` folder. It will also convert any .md (markdown) files into HTML.
+- `bundle exec jekyll build --incremental` will only build files that have changed.
+- `bundle exec jekyll serve` will build the site, and start a simple webserver on http://localhost:4000. Just like webpack, it senses any changed files and will rebuild the site on demand. `CTRL-C` to quit the server.
+- `bundle exec jekyll serve --incremental` will build just the needed files, and run the local webserver,
 
 You can now move on to [[Publishing your changes]]
