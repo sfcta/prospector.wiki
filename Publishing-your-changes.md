@@ -4,7 +4,7 @@ As of now, this is an *internal site* so we don't have to worry about hosting. W
 
 ## Pushing to the internal agency web server
 
-- To push we use a tool called `scp' ("secure copy") which is part of the SSH suite of tools. SSH and scp are installed along with Git for Windows, or should already be on your Mac.
+- To push we use a tool called `scp` ("secure copy") which is part of the SSH suite of tools. SSH and scp are installed along with Git for Windows, or should already be on your Mac.
 - Test all changes on your local machine before pushing!
 - Did you test on Internet Explorer, Chrome, and Firefox? What about Safari?
 
