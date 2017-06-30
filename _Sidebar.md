@@ -24,7 +24,7 @@
 #### [[Task 4: Implement]]
 
 #### [[Task 5: Documentation]]
-- [Documentation Home]()
+- [Documentation Home](https://github.com/sfcta/warehouse/wiki/Task-5%3A-Documentation)
 - [[Setting up your development environment]]
 - [[Building Prospector locally]]
 - [[Publishing your changes]]
