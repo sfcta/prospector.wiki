@@ -1,3 +1,7 @@
+[&laquo; Back to Documentation](http://osgeo.org)
+
+---
+
 [OSGeo.org](http://osgeo.org) has a TON of useful information about PostGIS, including indexing. 
 
 PostGIS goes much faster if you create *indexes* on the columns that you perform selects and joins. This isn't mandatory, but will radically improve performance, especially on large tables.
