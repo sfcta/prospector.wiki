@@ -20,6 +20,7 @@ To really be productive you'll need to understand some of the components that we
 1. Use [PostgREST](https://postgrest.com/en/v4.1/) to fetch data from the database. It returns JSON and has a pretty flexible query language that you build into the URL of whatever you request.
 2. Use [Vue](https://vuejs.org) to build web components that do things -- it connects the widgets, buttons, dropdowns on your front end to the javascript code on the backend. The "Getting Started" guide on the Vue website tells you everything you need to know.
 3. Use either [Leaflet](http://leafletjs.com) or [MapBox GL](https://www.mapbox.com/) to show maps with clickable things on them.  I used Leaflet for the CMP tool, and MapBox for the TNC tool, since I didn't know which one I would like better. They are very similar, but only MapBox GL can do the 3D effects.
+4. I found a small, lightweight charting library called [Morris](http://Morris.js) but I don't think it's particularly special in any way -- and there are lots of other ones out there if you decide you need something else.
 
 Overall Architecture
 ====================
@@ -45,7 +46,6 @@ Each product is essentially a 'static' website, which means it is just raw HTML 
 - Web pages are written in modern "ES2015" javascript, which is transpiled using NPM and Webpack to work on older browsers.
 - UI interactivity built using Vuejs.org
 - Lots and lots of helper components are used to build the site, each being a solid implementation of a particular thing that we need. This makes for a long list of things to learn, but that's better than writing any of this stuff from scratch ourselves:
-   - Bootstrap for basic layout and mobile support
    - Semantic UI widget elements, for a nice modern look
    - Leaflet + MapBox for mapping
    - Morris.js for charts
