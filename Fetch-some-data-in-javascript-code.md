@@ -2,7 +2,7 @@
 
 ---
 
-Modern javascript has a nice function `fetch` which uses [[promises]] to grab the contents of a url in the background, and then continue when the background process is complete.
+Modern javascript has a nice function `fetch` which uses [promises](https://javascript.info/promise-basics) to grab the contents of a url in the background, and then continue when the background process is complete.
 
 Every function which supports `promise` always has a `.then()` function, which itself is a promise, so can call its own `.then()` function, and so on.
 
