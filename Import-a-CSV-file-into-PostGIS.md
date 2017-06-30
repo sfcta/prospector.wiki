@@ -26,7 +26,7 @@ Note, you can do everything using SQL commands, or you can point/click your way 
 3. You will probably want to add an *index* or two, so postgres can find rows keyed to specific fields. Add indexes for any field that you think you'll be doing frequent selects or joins.
    - For regular columns, use this:  
       ```sql
-      CREATE INDEX my_col_index ON mytable (colname);`
+      CREATE INDEX my_col_index ON mytable (colname);
       ```
    - For geospatial queries, add a PostGIS-style "GIST" geospatial index:
       ```sql
