@@ -1,4 +1,4 @@
-Here are some things you probably want to do. Add more as you think of them!
+Here are some things you probably want to do. Add more as you think of them!  You should have already gone through [[Setting up your development environment]].
 
 **Database recipes**
 
@@ -15,5 +15,5 @@ Here are some things you probably want to do. Add more as you think of them!
 
 **Server recipes**
 
-- Log into a server
-- Rebuild a server from scratch or backup
+- [[Log into a server]]
+- [[Rebuild a server from scratch or backup]]
