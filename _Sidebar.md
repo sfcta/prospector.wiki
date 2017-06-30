@@ -27,6 +27,6 @@
 - [[Setting up your development environment]]
 - [[Building Prospector locally]]
 - [[Publishing your changes]]
---[[Recipes for typical tasks]]
+- [[Recipes for typical tasks]]
 - [[Glossary]]
 
