@@ -1,3 +1,7 @@
+&laquo; Back to [[Recipes for typical tasks]]
+
+---
+
 PostgREST is currently set up to serve up all tables and views that are in one of two schemas:
 
 - The `api` schema is served at https://api.sfcta.org/api
