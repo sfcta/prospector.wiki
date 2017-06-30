@@ -1,14 +1,25 @@
 The SFCTA data warehouse "Prospector" is composed of several components. The back-end systems include Linux virtual machines running geospatial database software, and front-end web pages which access that data using Javascript, JSON, and HTML. The various pieces are described below.
 
+## Step-by-step for preparing your machine
+ 
 - [[Setting up your development environment]]
 - [[Building Prospector locally]]
 - [[Publishing your changes]]
 
+## Technologies You'll Want to Learn
 
-Things You'll Definitely Need to Know
-=====================================
-- [Javascript](http://javascript.info): the lingua franca of the web.
-- [SQL](https://www.postgresql.org/) - specifically, PostgreSQL
+The system is based on two languages: Javascript and SQL. Without basic knowledge of those, you won't be able to do much, so you should jump in and learn them! The tutorials below worked for me.
+
+- [Javascript](http://javascript.info): the lingua franca of the web. [This tutorial](http://javascript.info) taught me everything -- and you really just need to get through "Part 1". 
+- [SQL](https://www.postgresql.org/) - specifically, PostgreSQL.  [This tutorial](http://www.postgresqltutorial.com/) is comprehensive. Truth is you don't need a *ton* of SQL, the basics should get you pretty far.
+
+## Diving Deeper: Understanding the code 
+
+To really be productive you'll need to understand some of the components that we used to build the site. These are listed in the order I think you'll encounter/need them. Check out the [[Glossary]] too, for a brief description of each of the components.
+
+1. Use [PostgREST](https://postgrest.com/en/v4.1/) to fetch data from the database. It returns JSON and has a pretty flexible query language that you build into the URL of whatever you request.
+2. Use [Vue](https://vuejs.org) to build web components that do things -- it connects the widgets, buttons, dropdowns on your front end to the javascript code on the backend. The "Getting Started" guide on the Vue website tells you everything you need to know.
+3. Use either [Leaflet](http://leafletjs.com) or [MapBox GL](https://www.mapbox.com/) to show maps with clickable things on them.  I used Leaflet for the CMP tool, and MapBox for the TNC tool, since I didn't know which one I would like better. They are very similar, but only MapBox GL can do the 3D effects.
 
 Overall Architecture
 ====================
