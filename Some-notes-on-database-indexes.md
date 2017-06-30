@@ -1,4 +1,4 @@
-&laquo; Back to [Recipes for 
+&laquo; Back to [[Recipes for typical tasks]]
 
 ---
 
