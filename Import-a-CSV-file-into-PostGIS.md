@@ -1,3 +1,7 @@
+&laquo; Back to [[Recipes for typical tasks]]
+
+---
+
 First, make sure your data table is completely ready to go! PostGIS is very strict about integers, floats, and text fields being in the right places. Every row of your table must adhere to the table definition or the import will fail.
 
 Note, you can do everything using SQL commands, or you can point/click your way through the pgAdmin tool. Whichever you prefer. Here's how I do it.
