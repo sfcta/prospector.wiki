@@ -25,6 +25,7 @@ All three of the following systems are "virtual" linux server machiness (VMs), r
 |`prospector`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|The VM running the NGINX web server. This is the data portal website itself.|
 |`prospector-db`|The VM running the PostgreSQL database, with PostGIS geospatial extensions.|
 |`prospector-api`|The VM running (1) an NGINX webserver/reverse-proxy, (2) the PostgREST API server, which exposes database tables using standard HTTP and web protocols, and (3) the GeoServer map tile server, currently unused but it's there in case we need it. |
+|`prospector-extra`|A "staging web server" which is identical to `prospector` above, which allows you to test modifications to the data portal web site internally, without breaking the production server.|
 
 Front-End Development
 =====================
