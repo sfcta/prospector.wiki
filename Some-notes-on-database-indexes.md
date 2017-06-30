@@ -31,8 +31,11 @@ Some sample code, assuming that a column named `geom` in each table contains the
 CREATE INDEX sf_schools_gix ON sf_schools USING GIST (geom);
 CREATE INDEX sf_taxlots_gix ON sf_taxlots USING GIST (geom);
 CREATE INDEX sf_buildings_gix ON sf_buildings USING GIST (geom);
-CLUSTER jacksonco_streets USING jacksonco_streets_gix;
-VACUUM ANALYZE jacksonco_streets;
+CLUSTER sf_buildings USING sf_buildings_gix;
+CLUSTER sf_taxlots USING sf_taxlots_gix;
+VACUUM ANALYZE sf_schools;
+VACUUM ANALYZE sf_taxlots ;
+VACUUM ANALYZE sf_buildings ;
 ```
 
 It will take a few minutes to run, and then your database will be fast and spiffy.
