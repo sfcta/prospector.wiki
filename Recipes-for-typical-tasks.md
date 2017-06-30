@@ -5,6 +5,7 @@ Here are some things you probably want to do. Add more as you think of them!  Yo
 - [[Import a CSV file into PostGIS]]
 - [[Import a Shapefile into PostGIS]]
 - [[Publish a database table to the API Server]]
+- [[Some notes on database indexes]]
 
 **Website recipes**
 
