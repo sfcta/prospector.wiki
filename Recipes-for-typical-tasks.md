@@ -16,4 +16,5 @@ Here are some things you probably want to do. Add more as you think of them!  Yo
 **Server recipes**
 
 - [[Log into a server]]
+- [[Recover data from a backup]]
 - [[Rebuild a server from scratch or backup]]
