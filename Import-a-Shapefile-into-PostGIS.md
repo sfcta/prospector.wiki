@@ -1,3 +1,7 @@
+&laquo; Back to [[Recipes for typical tasks]]
+
+---
+
 *(This page could use some help!)*
 
 PostGIS comes with a tool called `shp2pgsql` which reads an ESRI shapefile and creates a .sql file which can be loaded into PostGIS.
