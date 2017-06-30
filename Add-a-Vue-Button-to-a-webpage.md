@@ -26,7 +26,7 @@ Here are some important details for working with Vue and Jekyll *together*, as w
 
 ## Adding an HTML element such as a button
 
-OK Now that we got that out of the way, to add a plain button labeled with the contents of variable `buttonTitle`, and which calls `clickedMyButton()` when pressed:
+OK Now that we got that out of the way, to add a plain button labeled with the contents of variable `buttonName`, and which calls `clickedMyButton()` when pressed:
 ```html
 <button v-on:click="clickedMyButton"> ${buttonName} </button>
 ```
