@@ -6,7 +6,7 @@ The code for Prospector is "static" meaning it is self-contained and doesn't req
 **Surge**
 
 If you have `surge` installed on your machine (which you can install with `npm install -g surge`), you can publish on the Internet in mere seconds:
-```
+```bash
 cd prospector/build
 surge
 ```
