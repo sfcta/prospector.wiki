@@ -1,3 +1,7 @@
+&laquo; Back to [[Recipes for typical tasks]]
+
+---
+
 Use `ssh` to log into any of the virtual machine (VM) servers; ssh was installed on your machine when you installed Git.
 
 **The basics**
