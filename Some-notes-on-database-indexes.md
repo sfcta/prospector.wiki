@@ -1,4 +1,4 @@
-[&laquo; Back to Documentation](http://osgeo.org)
+&laquo; Back to [Recipes for 
 
 ---
 
