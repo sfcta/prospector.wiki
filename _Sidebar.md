@@ -24,6 +24,7 @@
 #### [[Task 4: Implement]]
 
 #### [[Task 5: Documentation]]
+- [Documentation Home]()
 - [[Setting up your development environment]]
 - [[Building Prospector locally]]
 - [[Publishing your changes]]
