@@ -1,10 +1,14 @@
 # SFCTA Warehouse
 
-We're building a data warehouse for SFCTA! Project notes will go here.
+We're building a data warehouse for SFCTA! Find all kinds of details and documentation about it here.
 
-## [[Task 1: Review Data]]
+## [[Phase 1: Setup Data Warehouse and Visualization Infrastructure]]
 
-The main deliverable for Task 1 is a memo summarizing the target datasets, an approach to continuous longitudinal data updates, and eventual expansion of the data warehouse into additional datasets. 
+The first phase of this project was implemented in May-June 2017. Several decisions about the technologies and architecture of this system were made especially in the context of CMP and Dynamic Transit Assignment (Fast-Trips) data. A PostgreSQL database backend was setup along with PostGREST restful API. Prototype visualizations were setup on [Prospector](http://prospector/). The effort culminated with the release of a map visualization of TNC trips in SF - [TNCs Today Data Explorer](http://tncstoday.sfcta.org/).
+
+## [[Phase 2: CMP 2017 Visualizations]]
+
+The main objective of the current phase will be to develop neat visualizations using CMP data and releasing them to the public along with CMP 2017 final report. 
 
 ## [[Task 2: Design Data Warehouse | Task 2: Design Warehouse]]
 
