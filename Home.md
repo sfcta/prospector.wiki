@@ -1,6 +1,6 @@
 # SFCTA Warehouse
 
-We're building a data warehouse for SFCTA! Find all kinds of details and documentation about it here.
+We're building a data warehouse for SFCTA! Find all kinds of details and documentation about it here. The organization of this wiki is expected to evolve along with the progress of this medium-to-long term project.
 
 ## [[Phase 2: CMP 2017 Visualizations]]
 
