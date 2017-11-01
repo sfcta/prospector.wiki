@@ -1,3 +1,6 @@
+### Phase 2: Meeting Notes
+- [[October 31, 2017|Project Meeting 2017.10.31]]
+
 ### Phase 1: Meeting Notes
 - [[June 9, 2017|Project Meeting 2017.06.09]]
 - [[June 2, 2017|Project Meeting 2017.06.02]]
