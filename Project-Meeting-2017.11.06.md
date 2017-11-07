@@ -1,0 +1,2 @@
+- Billy has found a way to pull out CMP viz into a stand-alone webpage and will finish coding it.
+- Bhargav to enter upcoming visualization tasks as issues so that Billy/Bhargav can start working on them.
