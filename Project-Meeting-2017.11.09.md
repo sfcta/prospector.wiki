@@ -6,3 +6,5 @@ At this point, it might just be good enough to create a master Excel spreadsheet
 
 The ability to save visualizations as an image file ([#19](../issues/19)) is an easy feature if we use Highcharts (which is what MTC is using for their vital signs website). With our current framework there does not appear to be a very easy way to do this based on Billy's research so far. We will for now demote this issue to a tier 2 (nice to have) category.
 
+Bhargav to upload all the mysql scripts that were use to create database tables and views.
+
