@@ -10,6 +10,7 @@
 ### [[Meeting Notes]]
 
 ### [[Phase 2 | Phase 2: CMP 2017 Visualizations]]
+- [[Publishing instructions for CMP congestion.sfcta.org site]]
 
 ### [[Phase 1 | Phase 1: Setup Data Warehouse and Visualization Infrastructure]]
 - [GDrive Folder](https://drive.google.com/drive/folders/0B1vydk_MXcKFTVoxX09xbHcwYW8)
