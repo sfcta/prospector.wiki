@@ -11,8 +11,8 @@ The external CMP site is hosted as a separate Github repository using Github Pag
     - `git clone git@github.com:sfcta/cmp.git ; cd cmp`
 2. Switch to `gh-pages` branch:
     - `git checkout gh-pages`
-3. Copy the built warehouse/prospector site from your local machine (assuming you're using Git Bash; or just use Windows Explorer):
-    - `cp -R ~/my-warehouse-repo/prospector/build/* .`
+3. Copy (recursively) the built warehouse/prospector site from your local machine (assuming you're using Git Bash; or just use Windows Explorer):
+    - `cp -r ~/my-warehouse-repo/prospector/build/* .`
 4. Delete lots of extraneous folders that are part of warehouse but aren't part of the CMP site:
     - `rm -rf autolos cmp-v0 safety tnc viz-template walkskims`
 5. Copy the standalone site HTML to the root index:
@@ -25,7 +25,7 @@ The external CMP site is hosted as a separate Github repository using Github Pag
 Seems like a lot of steps, but after you've cloned and pushed once it just boils down to this one script:
 ```bash
 cd ~/my-cmp-repo
-cp -R ~/my-warehouse-repo/prospector/build/* .
+cp -r ~/my-warehouse-repo/prospector/build/* .
 rm -rf autolos cmp-v0 safety tnc viz-template walkskims
 cp standalone/index.html .
 git commit -a -m "latest release comment"
