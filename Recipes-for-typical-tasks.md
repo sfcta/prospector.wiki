@@ -19,3 +19,8 @@ Here are some things you probably want to do. Add more as you think of them!  Yo
 - [[Log into a server]]
 - [[Recover data from a backup]]
 - [[Rebuild a server from scratch or backup]]
+
+**GitHub recipes**
+
+- [[Move a folder from one repo to another]]
+
