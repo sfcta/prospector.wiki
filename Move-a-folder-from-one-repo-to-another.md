@@ -2,20 +2,26 @@ These are steps for moving dora from under warehouse repo to its own repo fasttr
 
 1. Clone the source repo at a new location say C:\temp, disconnect remote origin (to be safe), and filter only the folder we need (in this case dora).
 ```
-git clone https://github.com/sfcta/warehouse
-cd warehouse
-git filter-branch --subdirectory-filter dora -- --all
+C:\temp> git clone https://github.com/sfcta/warehouse
+C:\temp> cd warehouse
+C:\temp\warehouse> git filter-branch --subdirectory-filter dora -- --all
 ```
 
 2. Clone the destination repo also in C:\temp and change directory into it.
 ```
-git clone https://github.com/sfcta/fasttrips-dora
-cd fasttrips-dora
+C:\temp> git clone https://github.com/sfcta/fasttrips-dora
+C:\temp> cd fasttrips-dora
 ```
 
-3. Add source repo as a remote to destination repo, pull it in, and remove the remote
+3. Add source repo as a remote to destination repo, pull it in, and remove the newly added remote souce repo.
 ```
-git remote add warehouse ../warehouse/
-git pull warehouse master --allow-unrelated-histories
-git remote rm warehouse
+C:\temp\fasttrips-dora> git remote add warehouse ../warehouse/
+C:\temp\fasttrips-dora> git pull warehouse master --allow-unrelated-histories
+C:\temp\fasttrips-dora> git remote rm warehouse
+```
+
+4. Pull from remote origin and push the transferred code to remote origin.
+```
+C:\temp\fasttrips-dora> git pull
+C:\temp\fasttrips-dora> git push
 ```
