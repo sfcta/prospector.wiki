@@ -4,6 +4,7 @@ These are steps for moving dora from under warehouse repo to its own repo fasttr
 ```
 C:\temp> git clone https://github.com/sfcta/warehouse
 C:\temp> cd warehouse
+C:\temp> git remote rm origin
 C:\temp\warehouse> git filter-branch --subdirectory-filter dora -- --all
 ```
 
