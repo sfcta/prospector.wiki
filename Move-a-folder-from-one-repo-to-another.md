@@ -20,7 +20,7 @@ C:\temp\fasttrips-dora> git pull warehouse master --allow-unrelated-histories
 C:\temp\fasttrips-dora> git remote rm warehouse
 ```
 
-4. Pull from remote origin and push the transferred code to remote origin.
+4. Pull from remote origin and push the transferred and merged code to remote origin.
 ```
 C:\temp\fasttrips-dora> git pull
 C:\temp\fasttrips-dora> git push
