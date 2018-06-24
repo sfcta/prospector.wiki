@@ -1,4 +1,4 @@
-# SFCTA Warehouse
+# SFCTA Prospector
 
 We're building a data warehouse for SFCTA! Find all kinds of details and documentation about it here. The organization of this wiki is expected to evolve along with the progress of this medium-to-long term project.
 
