@@ -1,6 +1,8 @@
 # SFCTA Prospector
 
-We're building a data warehouse for SFCTA! Find all kinds of details and documentation about it here.
+We have built a data warehouse and visualization platform called Prospector here at SFCTA. Find all kinds of details and documentation about it here. Please note that this is still a work in progress. Do not hesitate to reach out sfcta-prospector@googlegroups.com if you have any questions.
+
+Please feel free to fork it and submit pull requests if you get a chance to develop some useful visualization tools.
 
 The SFCTA data warehouse "Prospector" is composed of several components. The back-end systems include Linux virtual machines running geospatial database software, and front-end web pages which access that data using Javascript, JSON, and HTML. The various pieces are described below.
 
