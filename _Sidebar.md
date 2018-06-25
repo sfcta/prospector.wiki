@@ -1,6 +1,5 @@
-# [[SFCTA Warehouse|home]]
 
-### [[Documentation Home]]
+### [[Documentation Home | Home]]
 - [[Setting up your development environment]]
 - [[Building Prospector locally]]
 - [[Publishing your changes]]
