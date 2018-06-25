@@ -9,7 +9,6 @@
 - [[Publishing instructions for CMP standalone site]]
 - [[Dataset Assessment Template]]
 - [[Data Assessment - CMP data]]
-- [[Data Assessment - Fast-Trips]]
 - [[Longitudinal Updates]]
 - [[Planning for New Datasets]]
 - [[CMP Data Schema]]
