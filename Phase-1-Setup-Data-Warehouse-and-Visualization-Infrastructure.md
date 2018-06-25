@@ -10,7 +10,7 @@ These tasks will be flexible, based on findings from Task 1, our continuing conv
 
 - See [[Software and Tools]] for the packages we're considering using
 
-## [[Task 3 Develop Data Acquisition and Maintenance Protocols & Procedures | Task 3 Data Protocols & Procedures]]
+## [[Task 3 Develop Data Acquisition and Maintenance Protocols & Procedures | Task 3: Data Protocols & Procedures]]
 
 We will develop a set of data acquisition and maintenance protocols and procedures for incorporating dynamic transit assignment (DTA) model outputs, observed transit AVL and APC data, congestion monitoring data (CMP), and observed traffic count data. 
 
