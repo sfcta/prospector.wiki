@@ -30,10 +30,6 @@
 - [[Implementation Alternatives]]
 - [[Server Architecture]]
 
-**[[Task 3 Data Protocols & Procedures]]**
-
-**[[Task 4 Implement]]**
-
-**[[Task 5 Documentation | Documentation Home]]**
+**[[Documentation Home | Documentation Home]]**
 
 
