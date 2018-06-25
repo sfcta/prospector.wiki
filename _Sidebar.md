@@ -7,8 +7,6 @@
 - [[Recipes for typical tasks]]
 - [[Glossary]]
 
-### [[Meeting Notes]]
-
 ### [[Phase 2 | Phase 2 CMP 2017 Visualizations]]
 - [[Publishing instructions for CMP standalone site]]
 
