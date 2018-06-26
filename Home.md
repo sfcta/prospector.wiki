@@ -56,6 +56,3 @@ Each product is essentially a 'static' website, which means it is just raw HTML 
    - Leaflet + MapBox for mapping
    - Morris.js for charts
 
-
-
-
