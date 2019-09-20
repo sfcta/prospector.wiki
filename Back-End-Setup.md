@@ -6,18 +6,7 @@ Download and install PostgreSQL for windows - https://www.enterprisedb.com/downl
 * An user interface called `PgAdmin 4` would also be installed.
 * Open `PgAdmin 4` post installation (this opens in a browser window) and connect to the PostgreSQL server (which is probably going to be detected automatically).
 * Once the connection to server is established, you should see `Databases`, `Login/Group Roles`, and `Tablespaces` within it.
-* Right-click on `Login/Group Roles` and create -> Login/Group Role... called `staff`. Set a password and choose options to generate the following definition of the user in SQL:
-```sql
-CREATE USER staff WITH
-  LOGIN
-  NOSUPERUSER
-  INHERIT
-  CREATEDB
-  CREATEROLE
-  NOREPLICATION;
-```
-* You can use the `staff` login to perform most operations for Prospector.
-* Also create a new role called `anon`. This will be used to access certain view via the RESTful API (PostgREST):
+* Right-click on `Login/Group Roles` and create -> Login/Group Role... called `anon`. This will be used to access certain view via the RESTful API (PostgREST):
 ```sql
 CREATE ROLE anon WITH
   NOLOGIN
@@ -27,6 +16,22 @@ CREATE ROLE anon WITH
   NOCREATEROLE
   NOREPLICATION;
 ```
+* Also, create a new login called `staff`. Set a password and choose options to generate the following definition of the user in SQL. Make sure to add `anon` role in the `Membership` tab.
+```sql
+-- User: staff
+-- DROP USER staff;
+
+CREATE USER staff WITH
+  LOGIN
+  NOSUPERUSER
+  INHERIT
+  CREATEDB
+  CREATEROLE
+  NOREPLICATION;
+
+GRANT anon TO staff;
+```
+* You can use the `staff` login to perform most operations for Prospector.
 * Create a new database called `prospector` and set the owner to `staff`:
 ```sql
 CREATE DATABASE prospector
@@ -69,7 +74,7 @@ TABLESPACE pg_default;
 ALTER TABLE api.mytable
     OWNER to staff;
 ```
-* Create a new view of `mytable` in `api` schema called `mytable_view`:
+* Create a new view of `mytable` in `api` schema called `mytable_view`. Make sure that `anon` role has `select` permission on it.
 ```sql
 -- View: api.mytable_view
 
@@ -82,11 +87,35 @@ CREATE OR REPLACE VIEW api.mytable_view AS
 
 ALTER TABLE api.mytable_view
     OWNER TO staff;
+
+GRANT ALL ON TABLE api.mytable_view TO staff;
+GRANT SELECT ON TABLE api.mytable_view TO anon;
 ```
 * _**Important Note**_: the table `mytable` has been created in `api` schema just for testing purposes. In production, all the tables would be in separate schema(s) and only the views of them (required for visualization through Prospector) will be created in `Views` in `api` schema.
 
 Now you are ready to move on to the next step of installing PostgREST!
 
 ## 2. PostgREST
+First, add `C:\Program Files\PostgreSQL\11\bin` to the Path environment variable. This is because PostgREST requires some of those libraries. All required documentation can be found here -https://postgrest.org.
+* Download PostgREST for Windows - https://github.com/PostgREST/postgrest/releases/latest. Again, the latest release should work. At the time of writing this document, it was v6.0.2 - https://github.com/PostgREST/postgrest/releases/download/v6.0.2/postgrest-v6.0.2-windows-x64.zip
+* It is just an exe file `postgrest.exe`. Put it under `C:\postgrest`.
+* Now, it needs a configuration file as an argument. An example is given here - https://github.com/sfcta/prospector/blob/master/db-backend/api-server/postgrest.conf.
+* Create a text file in `C:\postgrest` called `pgapi.conf` with contents as shown below. Substitute `<mysecretpassword>` with the password you chose for `staff` login.
+```bash
+db-uri = "postgres://staff:<mysecretpassword>@localhost:5432/prospector"
+db-schema = "api"
+db-anon-role = "anon"
+```
+* Run postgrest.exe from command prompt with `pgapi.conf` as an argument.
+```bash
+c:\postgrest>postgrest.exe pgapi.conf
+Listening on port 3000
+Attempting to connect to the database...
+Connection successful
+```
+* Now, this should provide you with access to all tables in `api` schema (with `anon` select permission) through your browser! Since the port is 3000, try `http://localhost:3000/mytable_view` in the browser. 
+* Since there are no records in the table, it should just show you an empty list `[]`. If you are able to see this, then you have successfully set up PostgREST! 
+* You can now upload a bunch of tables, create views with appropriate permissions and access them from Prospector for visualizing data!
+
 
 ## 3. NGINX
