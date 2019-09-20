@@ -125,3 +125,45 @@ You can now upload a bunch of tables, create views with appropriate permissions 
 
 
 ## 3. NGINX
+For additional security, you could also setup NGINX reverse proxy. Ideally, it should be setup on a different server from where PostgreSQL has been installed. However, these instructions show how it can be setup on the same machine.
+
+* Download NGINX installation file for Windows - https://nginx.org/en/download.html. The latest version is 1.17.3.
+* Unzip the contents of the zip file in `C:\nginx-1.17.3`.
+* Setup the config file - `conf\nginx.conf` (you may want to make a copy of the as backup before editing it). In the `server` block of the `nginx.conf` add a new location `/api/` before the root location '/'.
+```nginx
+...
+    server {
+...
+        location /api/ {
+            default_type  application/json;
+            proxy_hide_header Content-Location;
+            add_header Content-Location  /api/$upstream_http_content_location;
+            proxy_set_header  Connection "";
+            proxy_http_version 1.1;
+            proxy_pass http://localhost:3000/;
+            proxy_redirect default;
+        }
+
+        location / {
+            root   html;
+            index  index.html index.htm;
+        }
+...
+```
+* Instructions for running NGINX on Windows can be found here - http://nginx.org/en/docs/windows.html. Go to command prompt and start nginx.
+```bash
+C:\nginx-1.17.3>start nginx.exe
+```
+* This creates log files in `C:\nginx-1.17.3\logs`.
+* If you make changes to the configuration then reload NGINX.
+```bash
+C:\nginx-1.17.3>nginx -s reload
+```
+* To stop NGINX, use the followig command.
+```bash
+C:\nginx-1.17.3>nginx -s quit
+```
+* Now, test access to `api` schema view by going to `http://localhost/api/mytable_view` in the browser. If it runs successfully, you are all set!
+* If not, check `C:\nginx-1.17.3\logs\error.log` for clues to fix the configuration setting.
+
+
