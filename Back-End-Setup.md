@@ -114,8 +114,10 @@ Attempting to connect to the database...
 Connection successful
 ```
 * Now, this should provide you with access to all tables in `api` schema (with `anon` select permission) through your browser! Since the port is 3000, try `http://localhost:3000/mytable_view` in the browser. 
-* Since there are no records in the table, it should just show you an empty list `[]`. If you are able to see this, then you have successfully set up PostgREST! 
-* You can now upload a bunch of tables, create views with appropriate permissions and access them from Prospector for visualizing data!
+
+Since there are no records in the table, it should just show you an empty list `[]`. If you are able to see this, then you have successfully set up PostgREST! 
+
+You can now upload a bunch of tables, create views with appropriate permissions and access them from Prospector for visualizing data!
 
 
 ## 3. NGINX
