@@ -1,5 +1,9 @@
 The back-end setup of Prospector primarily involves installing PostgreSQL and PostgREST. Optionally, for improved performance and security, an NGINX reverse proxy can be setup in front of the database (PostgreSQL) and RESTful API (PostgREST). There are some script and config files in the repository (https://github.com/sfcta/prospector/tree/master/db-backend) if you would like to set this up on a Linux machine. Here is step-by-step setup process on Windows:
 
+1. [PostgreSQL](#1-postgresql)
+1. [PostgREST](#2-postgrest)
+1. [NGINX](#3-nginx)
+
 ## 1. PostgreSQL
 Download and install PostgreSQL for windows - https://www.enterprisedb.com/downloads/postgres-postgresql-downloads. The latest version (v11.5) should work well.
 * During the installation process, you would have chosen a password for the superuser `postgres`.
