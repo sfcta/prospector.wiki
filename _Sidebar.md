@@ -2,6 +2,7 @@
 ### [[Documentation Home | Home]]
 
 **Get Started**
+- [[Back-End Setup]]
 - [[Setting up your development environment]]
 - [[Building Prospector locally]]
 - [[Publishing your changes]]
