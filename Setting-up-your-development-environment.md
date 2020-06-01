@@ -4,6 +4,14 @@ To edit the Prospector website, you will need some software installed and set up
 
 [Jekyll](https://jekyllrb.com/) is the static website generator which powers GitHub Pages and lots of other blogs and static sites. 
 
+Instructions for installing Jekyll on Windows are based on those available from [this page](https://jekyllrb.com/docs/installation/windows/).
+
+  1. Install Ruby - use [Ruby Installer](https://rubyinstaller.org/downloads/). Install a 32-bit version *WITH DEVKIT*. 
+ **Ruby+Devkit 2.6.6-1 (x86)** is recommended. Make sure to run the `ridk install` step on the last stage of the installaton wizard. Please note this step could take a while. Again, install the 32-bit version and not the 64-bit version to avoid running into any compatibility issues.
+  2. Install jekyll and its dependencies - run `gem install bundler wdm jekyll` in a new command prompt.
+
+**Old instructions for Prospector v0.0.1**
+
 *ON MAC:* Follow the instructions on the "Requirements" section only, on [this page](https://help.github.com/articles/setting-up-your-github-pages-site-locally-with-jekyll/#platform-mac) to install Ruby and Jekyll.
 
 *ON WINDOWS:* It is a pain to set up on Windows 7. It's much easier on Windows 10, alas. Anyway I found [this guide](https://labs.sverrirs.com/jekyll/) which I've cribbed below:
