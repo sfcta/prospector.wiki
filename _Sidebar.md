@@ -11,6 +11,7 @@
 - [[Recipes for typical tasks]]
 - [[Glossary]]
 - [[Publishing instructions for CMP standalone site]]
+- [[Deploying a new release GitHub Pages and Prospector]]
 
 **Platform Considerations**
 - [[Software and Tools]]
