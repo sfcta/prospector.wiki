@@ -17,7 +17,9 @@ Then install all the jekyll and webpack dependencies needed to build prospector:
 bundle install  
 
 # Set up node dependencies
-npm install
+npm install  # this tries to install the latest version of node packages given the constraints in package.json
+# so alternatively, run (if you don't want to deal with potential breaking changes in other packages)
+npm ci  # this installs exactly what's in package-lock.json
 ```
 
 ## Step 3) Build, serve files locally, and update automatically
